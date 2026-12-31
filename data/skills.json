@@ -1,0 +1,1206 @@
+{
+  "plugin": "AuraSkills",
+  "maxLevel": 50,
+  "enabledCount": 5,
+  "disabledCount": 6,
+  "skills": [
+    {
+      "id": "mining",
+      "displayName": "Mining (Khai Khoáng)",
+      "shortName": "Mining",
+      "icon": "⛏",
+      "color": "#7CE8FF",
+      "maxLevel": 50,
+      "description": "Đào đá và quặng tự nhiên theo bậc độ hiếm. Liên kết trực tiếp với hệ thống Rương Kho Báu Mỏ (mốc Lv 20, 40, 50).",
+      "antiFarm": "Bật check_replace chống đặt lại block và tắt Silk Touch cho toàn bộ quặng.",
+      "manaAbility": "Speed Mine (đào tăng tốc tạm thời)",
+      "statPatterns": [
+        "+1 Luck mỗi 1 cấp",
+        "+1 Toughness mỗi 2 cấp",
+        "+300 PC mỗi 5 cấp (Lv 5–45)"
+      ],
+      "sources": [
+        {
+          "id": "basalt",
+          "name": "Basalt",
+          "xp": 0.2,
+          "tier": "Đá Nether / End",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "blackstone",
+          "name": "Blackstone",
+          "xp": 0.2,
+          "tier": "Đá Nether / End",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "end_stone",
+          "name": "End Stone",
+          "xp": 0.2,
+          "tier": "Đá Nether / End",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "netherrack",
+          "name": "Netherrack",
+          "xp": 0.2,
+          "tier": "Đá Nether / End",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "andesite",
+          "name": "Andesite",
+          "xp": 0.4,
+          "tier": "Đá nền Overworld",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "cobbled_deepslate",
+          "name": "Cobbled Deepslate",
+          "xp": 0.4,
+          "tier": "Đá nền Overworld",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "cobblestone",
+          "name": "Cobblestone",
+          "xp": 0.4,
+          "tier": "Đá nền Overworld",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "deepslate",
+          "name": "Deepslate",
+          "xp": 0.4,
+          "tier": "Đá nền Overworld",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "diorite",
+          "name": "Diorite",
+          "xp": 0.4,
+          "tier": "Đá nền Overworld",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "granite",
+          "name": "Granite",
+          "xp": 0.4,
+          "tier": "Đá nền Overworld",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "stone",
+          "name": "Stone",
+          "xp": 0.4,
+          "tier": "Đá nền Overworld",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "tuff",
+          "name": "Tuff",
+          "xp": 0.4,
+          "tier": "Đá nền Overworld",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "coal_ore",
+          "name": "Coal Ore",
+          "xp": 3.5,
+          "tier": "Quặng tầng 1 (Than/Đồng)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "copper_ore",
+          "name": "Copper Ore",
+          "xp": 3.5,
+          "tier": "Quặng tầng 1 (Than/Đồng)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "deepslate_coal_ore",
+          "name": "Deepslate Coal Ore",
+          "xp": 3.5,
+          "tier": "Quặng tầng 1 (Than/Đồng)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "deepslate_copper_ore",
+          "name": "Deepslate Copper Ore",
+          "xp": 3.5,
+          "tier": "Quặng tầng 1 (Than/Đồng)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "deepslate_iron_ore",
+          "name": "Deepslate Iron Ore",
+          "xp": 7,
+          "tier": "Quặng tầng 2 (Sắt)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "iron_ore",
+          "name": "Iron Ore",
+          "xp": 7,
+          "tier": "Quặng tầng 2 (Sắt)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "nether_gold_ore",
+          "name": "Nether Gold Ore",
+          "xp": 8,
+          "tier": "Quặng tầng 3 (Nether)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "nether_quartz_ore",
+          "name": "Nether Quartz Ore",
+          "xp": 8,
+          "tier": "Quặng tầng 3 (Nether)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "deepslate_lapis_ore",
+          "name": "Deepslate Lapis Ore",
+          "xp": 11,
+          "tier": "Quặng tầng 4 (Redstone/Lapis)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "deepslate_redstone_ore",
+          "name": "Deepslate Redstone Ore",
+          "xp": 11,
+          "tier": "Quặng tầng 4 (Redstone/Lapis)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "lapis_ore",
+          "name": "Lapis Ore",
+          "xp": 11,
+          "tier": "Quặng tầng 4 (Redstone/Lapis)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "redstone_ore",
+          "name": "Redstone Ore",
+          "xp": 11,
+          "tier": "Quặng tầng 4 (Redstone/Lapis)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "deepslate_gold_ore",
+          "name": "Deepslate Gold Ore",
+          "xp": 14,
+          "tier": "Quặng tầng 5 (Vàng)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "gold_ore",
+          "name": "Gold Ore",
+          "xp": 14,
+          "tier": "Quặng tầng 5 (Vàng)",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "deepslate_diamond_ore",
+          "name": "Deepslate Diamond Ore",
+          "xp": 40,
+          "tier": "Quặng hiếm",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "diamond_ore",
+          "name": "Diamond Ore",
+          "xp": 40,
+          "tier": "Quặng hiếm",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "deepslate_emerald_ore",
+          "name": "Deepslate Emerald Ore",
+          "xp": 50,
+          "tier": "Quặng cực hiếm",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "emerald_ore",
+          "name": "Emerald Ore",
+          "xp": 50,
+          "tier": "Quặng cực hiếm",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        },
+        {
+          "id": "ancient_debris",
+          "name": "Ancient Debris",
+          "xp": 140,
+          "tier": "Cổ thạch tối thượng",
+          "silkTouchAllowed": false,
+          "requiresMature": false
+        }
+      ],
+      "milestones": [
+        {
+          "level": 10,
+          "rewards": [
+            "800 PC"
+          ],
+          "note": "Mo khoa Lucky Miner I (+ti le x2 quang) & nhan 800 PC!"
+        },
+        {
+          "level": 20,
+          "rewards": [
+            "Perk +5% tỉ lệ rơi Rương Kho Báu Mỏ",
+            "1.500 PC"
+          ],
+          "note": "+5% ti le roi Ruong Kho Bau Mo & nhan 1.500 PC!"
+        },
+        {
+          "level": 30,
+          "rewards": [
+            "3.000 PC",
+            "4x Diamond"
+          ],
+          "note": "Mo khoa Speed Mine & nhan 3.000 PC + 4x Kim cuong!"
+        },
+        {
+          "level": 40,
+          "rewards": [
+            "Perk +10% tỉ lệ Rương Hiếm/Sử Thi",
+            "6.000 PC",
+            "1x Vé Thủy Triều (/wish)"
+          ],
+          "note": "+10% ti le Ruong Hiem/Su Thi, nhan 6.000 PC & 1 Ve /wish!"
+        },
+        {
+          "level": 50,
+          "rewards": [
+            "Perk +15% XP Mining từ Rương Mỏ",
+            "Danh hiệu [Tho Mo Vuc Tham]",
+            "15.000 PC",
+            "2x Vé Thủy Triều (/wish)"
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "fishing",
+      "displayName": "Fishing (Câu Cá)",
+      "shortName": "Fishing",
+      "icon": "🎣",
+      "color": "#38B6D6",
+      "maxLevel": 50,
+      "description": "Câu cá Vanilla và cá Original của EvenMoreFish (kèm thưởng XP cộng thêm theo độ hiếm & giải đấu 2 giờ/lần).",
+      "antiFarm": "XP cộng theo vật phẩm thực tế câu được và bậc độ hiếm EvenMoreFish.",
+      "manaAbility": "Sharp Hook (tăng sát thương và hiệu quả cần câu)",
+      "statPatterns": [
+        "+1 Luck mỗi 1 cấp",
+        "+1 Wisdom mỗi 2 cấp",
+        "+300 PC mỗi 5 cấp (Lv 5–45)"
+      ],
+      "sources": [
+        {
+          "id": "bone",
+          "name": "Bone",
+          "xp": 2,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "bowl",
+          "name": "Bowl",
+          "xp": 2,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "leather",
+          "name": "Leather",
+          "xp": 2,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "rotten_flesh",
+          "name": "Rotten Flesh",
+          "xp": 2,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "stick",
+          "name": "Stick",
+          "xp": 2,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "water_bottle",
+          "name": "Water Bottle",
+          "xp": 2,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "string",
+          "name": "String",
+          "xp": 2.5,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "leather_boots",
+          "name": "Leather Boots",
+          "xp": 3,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "tripwire_hook",
+          "name": "Tripwire Hook",
+          "xp": 3,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "ink_sac",
+          "name": "Ink Sac",
+          "xp": 4,
+          "tier": "Vật phẩm phụ",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "cod",
+          "name": "Cod",
+          "xp": 8,
+          "tier": "Cá Vanilla",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "salmon",
+          "name": "Salmon",
+          "xp": 10,
+          "tier": "Cá Vanilla",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "pufferfish",
+          "name": "Pufferfish",
+          "xp": 14,
+          "tier": "Cá Vanilla",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "tropical_fish",
+          "name": "Tropical Fish",
+          "xp": 15,
+          "tier": "Cá Vanilla",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "bow",
+          "name": "Bow",
+          "xp": 20,
+          "tier": "Kho báu câu cá",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "fishing_rod",
+          "name": "Fishing Rod",
+          "xp": 20,
+          "tier": "Kho báu câu cá",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "name_tag",
+          "name": "Name Tag",
+          "xp": 25,
+          "tier": "Kho báu câu cá",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "saddle",
+          "name": "Saddle",
+          "xp": 25,
+          "tier": "Kho báu câu cá",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "nautilus_shell",
+          "name": "Nautilus Shell",
+          "xp": 30,
+          "tier": "Kho báu câu cá",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "enchanted_book",
+          "name": "Enchanted Book",
+          "xp": 35,
+          "tier": "Kho báu câu cá",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        }
+      ],
+      "milestones": [
+        {
+          "level": 10,
+          "rewards": [
+            "800 PC"
+          ],
+          "note": "Mo khoa Lucky Catch I (+do hiem khi cau) & nhan 800 PC!"
+        },
+        {
+          "level": 20,
+          "rewards": [
+            "Perk +10% XP câu cá",
+            "1.500 PC"
+          ],
+          "note": "+10% XP cau ca & nhan 1.500 PC!"
+        },
+        {
+          "level": 30,
+          "rewards": [
+            "3.000 PC",
+            "2x Nautilus Shell"
+          ],
+          "note": "Mo khoa Treasure Hunter & nhan 3.000 PC + 2x Vo Nautilus!"
+        },
+        {
+          "level": 40,
+          "rewards": [
+            "6.000 PC",
+            "1x Vé Thủy Triều (/wish)"
+          ],
+          "note": "Nhan 6.000 PC & 1x Ve Thuy Trieu (/wish)!"
+        },
+        {
+          "level": 50,
+          "rewards": [
+            "Danh hiệu [Bac Thay Ngu Phu]",
+            "15.000 PC",
+            "2x Vé Thủy Triều (/wish)"
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "fighting",
+      "displayName": "Hunting (Săn Quái)",
+      "shortName": "Hunting",
+      "icon": "⚔",
+      "color": "#FF8B8B",
+      "maxLevel": 50,
+      "description": "Tiêu diệt quái vật tự nhiên từ cơ bản, hầm ngục/biển sâu đến Boss lớn như Warden và Ender Dragon.",
+      "antiFarm": "Mob từ lồng Spawner bị giảm XP mạnh để cân bằng tiến độ.",
+      "manaAbility": "Lightning Blade (tăng tốc đánh và sát thương chớp)",
+      "statPatterns": [
+        "+1 Strength mỗi 1 cấp",
+        "+1 Health mỗi 2 cấp",
+        "+300 PC mỗi 5 cấp (Lv 5–45)"
+      ],
+      "sources": [
+        {
+          "id": "slime",
+          "name": "Slime",
+          "xp": 6,
+          "tier": "Quái cơ bản",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "spider",
+          "name": "Spider",
+          "xp": 7,
+          "tier": "Quái cơ bản",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "zombie",
+          "name": "Zombie",
+          "xp": 7,
+          "tier": "Quái cơ bản",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "husk",
+          "name": "Husk",
+          "xp": 8,
+          "tier": "Quái cơ bản",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "skeleton",
+          "name": "Skeleton",
+          "xp": 8,
+          "tier": "Quái cơ bản",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "drowned",
+          "name": "Drowned",
+          "xp": 9,
+          "tier": "Quái cơ bản",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "pillager",
+          "name": "Pillager",
+          "xp": 14,
+          "tier": "Quái trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "creeper",
+          "name": "Creeper",
+          "xp": 15,
+          "tier": "Quái trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "phantom",
+          "name": "Phantom",
+          "xp": 16,
+          "tier": "Quái trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "witch",
+          "name": "Witch",
+          "xp": 18,
+          "tier": "Quái trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "enderman",
+          "name": "Enderman",
+          "xp": 20,
+          "tier": "Quái trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "blaze",
+          "name": "Blaze",
+          "xp": 22,
+          "tier": "Quái trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "piglin_brute",
+          "name": "Piglin Brute",
+          "xp": 24,
+          "tier": "Quái trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "guardian",
+          "name": "Guardian",
+          "xp": 30,
+          "tier": "Quái hầm ngục & Biển sâu",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "ghast",
+          "name": "Ghast",
+          "xp": 32,
+          "tier": "Quái hầm ngục & Biển sâu",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "wither_skeleton",
+          "name": "Wither Skeleton",
+          "xp": 35,
+          "tier": "Quái hầm ngục & Biển sâu",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "shulker",
+          "name": "Shulker",
+          "xp": 38,
+          "tier": "Quái hầm ngục & Biển sâu",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "ravager",
+          "name": "Ravager",
+          "xp": 45,
+          "tier": "Quái hầm ngục & Biển sâu",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "elder_guardian",
+          "name": "Elder Guardian",
+          "xp": 180,
+          "tier": "Boss & Mini-Boss",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "wither",
+          "name": "Wither",
+          "xp": 300,
+          "tier": "Boss & Mini-Boss",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "warden",
+          "name": "Warden",
+          "xp": 350,
+          "tier": "Boss & Mini-Boss",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "ender_dragon",
+          "name": "Ender Dragon",
+          "xp": 400,
+          "tier": "Boss & Mini-Boss",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        }
+      ],
+      "milestones": [
+        {
+          "level": 10,
+          "rewards": [
+            "800 PC"
+          ],
+          "note": "Tang sat thuong chi mang (+6%) & nhan 800 PC!"
+        },
+        {
+          "level": 20,
+          "rewards": [
+            "1.500 PC",
+            "16x Golden Carrot"
+          ],
+          "note": "Mo khoa Bleed nhe & nhan 1.500 PC + 16x Ca rot vang!"
+        },
+        {
+          "level": 30,
+          "rewards": [
+            "3.000 PC",
+            "16x Experience Bottle"
+          ],
+          "note": "Hoi mau nhe khi ha quai & nhan 3.000 PC + 16x Chai EXP!"
+        },
+        {
+          "level": 40,
+          "rewards": [
+            "6.000 PC",
+            "1x Vé Thủy Triều (/wish)"
+          ],
+          "note": "Tang uy luc san quai ham nguc, nhan 6.000 PC & 1x Ve /wish!"
+        },
+        {
+          "level": 50,
+          "rewards": [
+            "Danh hiệu [Sat Thu Dai Duong]",
+            "15.000 PC",
+            "2x Vé Thủy Triều (/wish)"
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "farming",
+      "displayName": "Farming (Nông Nghiệp)",
+      "shortName": "Farming",
+      "icon": "🌾",
+      "color": "#6EE7B7",
+      "maxLevel": 50,
+      "description": "Thu hoạch nông sản đạt độ chín 100%, mở khóa nhân đôi sản lượng và Replenish Assist.",
+      "antiFarm": "Bật check_replace và yêu cầu tuổi cây tối đa (age đầy đủ).",
+      "manaAbility": "Replenish (tự gieo lại hạt khi thu hoạch)",
+      "statPatterns": [
+        "+1 Luck mỗi 1 cấp",
+        "+1 Health mỗi 2 cấp",
+        "+300 PC mỗi 5 cấp (Lv 5–45)"
+      ],
+      "sources": [
+        {
+          "id": "bamboo",
+          "name": "Bamboo",
+          "xp": 0.8,
+          "tier": "Cây thu hoạch nhanh",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "cactus",
+          "name": "Cactus",
+          "xp": 0.8,
+          "tier": "Cây thu hoạch nhanh",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "kelp",
+          "name": "Kelp",
+          "xp": 0.8,
+          "tier": "Cây thu hoạch nhanh",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "sugar_cane",
+          "name": "Sugar Cane",
+          "xp": 0.8,
+          "tier": "Cây thu hoạch nhanh",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "beetroots",
+          "name": "Beetroots",
+          "xp": 3,
+          "tier": "Cây cơ bản chín 100%",
+          "silkTouchAllowed": true,
+          "requiresMature": true
+        },
+        {
+          "id": "carrots",
+          "name": "Carrots",
+          "xp": 3,
+          "tier": "Cây cơ bản chín 100%",
+          "silkTouchAllowed": true,
+          "requiresMature": true
+        },
+        {
+          "id": "potatoes",
+          "name": "Potatoes",
+          "xp": 3,
+          "tier": "Cây cơ bản chín 100%",
+          "silkTouchAllowed": true,
+          "requiresMature": true
+        },
+        {
+          "id": "wheat",
+          "name": "Wheat",
+          "xp": 3,
+          "tier": "Cây cơ bản chín 100%",
+          "silkTouchAllowed": true,
+          "requiresMature": true
+        },
+        {
+          "id": "melon",
+          "name": "Melon",
+          "xp": 4.5,
+          "tier": "Nông sản trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "pumpkin",
+          "name": "Pumpkin",
+          "xp": 4.5,
+          "tier": "Nông sản trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "cocoa",
+          "name": "Cocoa",
+          "xp": 5,
+          "tier": "Nông sản trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": true
+        },
+        {
+          "id": "sweet_berry_bush",
+          "name": "Sweet Berry Bush",
+          "xp": 5,
+          "tier": "Nông sản trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "cave_vines",
+          "name": "Cave Vines",
+          "xp": 6,
+          "tier": "Nông sản trung cấp",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "nether_wart",
+          "name": "Nether Wart",
+          "xp": 8,
+          "tier": "Nông sản hiếm",
+          "silkTouchAllowed": true,
+          "requiresMature": true
+        },
+        {
+          "id": "chorus_flower",
+          "name": "Chorus Flower",
+          "xp": 10,
+          "tier": "Nông sản hiếm",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "pitcher_plant",
+          "name": "Pitcher Plant",
+          "xp": 12,
+          "tier": "Nông sản hiếm",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "torchflower",
+          "name": "Torchflower",
+          "xp": 12,
+          "tier": "Nông sản hiếm",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        }
+      ],
+      "milestones": [
+        {
+          "level": 10,
+          "rewards": [
+            "800 PC"
+          ],
+          "note": "Mo khoa Bountiful Harvest I (+10% x2 nong san) & nhan 800 PC!"
+        },
+        {
+          "level": 20,
+          "rewards": [
+            "1.500 PC",
+            "32x Bone Meal"
+          ],
+          "note": "Mo khoa Replenish Assist & nhan 1.500 PC + 32x Bot xuong!"
+        },
+        {
+          "level": 30,
+          "rewards": [
+            "3.000 PC",
+            "16x Sea Pickle"
+          ],
+          "note": "Tang toc do sinh truong cay trong & nhan 3.000 PC!"
+        },
+        {
+          "level": 40,
+          "rewards": [
+            "6.000 PC",
+            "1x Vé Thủy Triều (/wish)"
+          ],
+          "note": "Mo khoa Geneticist, nhan 6.000 PC & 1x Ve /wish!"
+        },
+        {
+          "level": 50,
+          "rewards": [
+            "Danh hiệu [Dien Chu Thuy Sinh]",
+            "15.000 PC",
+            "2x Vé Thủy Triều (/wish)"
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "foraging",
+      "displayName": "Foraging (Khai Thác Gỗ)",
+      "shortName": "Foraging",
+      "icon": "🪓",
+      "color": "#FCD34D",
+      "maxLevel": 50,
+      "description": "Khai thác các loại gỗ Overworld, Pale Oak và thân nấm Nether tự nhiên.",
+      "antiFarm": "Bật check_replace — chỉ tính gỗ sinh trưởng tự nhiên.",
+      "manaAbility": "Treecapitator (chặt nhanh cả thân cây an toàn)",
+      "statPatterns": [
+        "+1 Luck mỗi 1 cấp",
+        "+1 Strength mỗi 2 cấp",
+        "+300 PC mỗi 5 cấp (Lv 5–45)"
+      ],
+      "sources": [
+        {
+          "id": "acacia_log",
+          "name": "Acacia Log",
+          "xp": 4,
+          "tier": "Gỗ phổ biến",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "birch_log",
+          "name": "Birch Log",
+          "xp": 4,
+          "tier": "Gỗ phổ biến",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "jungle_log",
+          "name": "Jungle Log",
+          "xp": 4,
+          "tier": "Gỗ phổ biến",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "oak_log",
+          "name": "Oak Log",
+          "xp": 4,
+          "tier": "Gỗ phổ biến",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "spruce_log",
+          "name": "Spruce Log",
+          "xp": 4,
+          "tier": "Gỗ phổ biến",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "cherry_log",
+          "name": "Cherry Log",
+          "xp": 6,
+          "tier": "Gỗ đặc thù",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "dark_oak_log",
+          "name": "Dark Oak Log",
+          "xp": 6,
+          "tier": "Gỗ đặc thù",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "mangrove_log",
+          "name": "Mangrove Log",
+          "xp": 6,
+          "tier": "Gỗ đặc thù",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "pale_oak_log",
+          "name": "Pale Oak Log",
+          "xp": 6,
+          "tier": "Gỗ đặc thù",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "crimson_stem",
+          "name": "Crimson Stem",
+          "xp": 7.5,
+          "tier": "Thân nấm Nether",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        },
+        {
+          "id": "warped_stem",
+          "name": "Warped Stem",
+          "xp": 7.5,
+          "tier": "Thân nấm Nether",
+          "silkTouchAllowed": true,
+          "requiresMature": false
+        }
+      ],
+      "milestones": [
+        {
+          "level": 10,
+          "rewards": [
+            "800 PC"
+          ],
+          "note": "Mo khoa Lumberjack I (+10% x2 go) & nhan 800 PC!"
+        },
+        {
+          "level": 20,
+          "rewards": [
+            "1.500 PC",
+            "8x Pale Oak Sapling"
+          ],
+          "note": "Mo khoa Safe Treecapitator & nhan 1.500 PC!"
+        },
+        {
+          "level": 30,
+          "rewards": [
+            "3.000 PC",
+            "16x Lantern"
+          ],
+          "note": "Mo khoa Valor & nhan 3.000 PC + 16x Den long!"
+        },
+        {
+          "level": 40,
+          "rewards": [
+            "6.000 PC",
+            "1x Vé Thủy Triều (/wish)"
+          ],
+          "note": "+15% roi tao/mam cay hiem, nhan 6.000 PC & 1x Ve /wish!"
+        },
+        {
+          "level": 50,
+          "rewards": [
+            "Danh hiệu [Than Rung Terralith]",
+            "15.000 PC",
+            "2x Vé Thủy Triều (/wish)"
+          ],
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "fishingOriginal": {
+    "plugin": "EvenMoreFish v2.x",
+    "mode": "100% Original (Giữ nguyên toàn bộ danh sách & độ hiếm cá mặc định)",
+    "database": "SQLITE",
+    "xpMap": [
+      {
+        "rarityId": "common",
+        "rarityName": "Phổ thông (Common)",
+        "fishingXp": 18
+      },
+      {
+        "rarityId": "uncommon",
+        "rarityName": "Không phổ biến (Uncommon)",
+        "fishingXp": 28
+      },
+      {
+        "rarityId": "rare",
+        "rarityName": "Hiếm (Rare)",
+        "fishingXp": 45
+      },
+      {
+        "rarityId": "epic",
+        "rarityName": "Sử thi (Epic)",
+        "fishingXp": 85
+      },
+      {
+        "rarityId": "legendary",
+        "rarityName": "Huyền thoại (Legendary)",
+        "fishingXp": 160
+      }
+    ],
+    "competition": {
+      "durationMinutes": 15,
+      "minimumPlayers": 2,
+      "rotatingTypes": [
+        "LARGEST_FISH",
+        "MOST_FISH"
+      ],
+      "times": [
+        "00:00",
+        "02:00",
+        "04:00",
+        "06:00",
+        "08:00",
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00",
+        "20:00",
+        "22:00"
+      ],
+      "rewards": [
+        {
+          "rank": "Hạng #1",
+          "rewards": [
+            "1.200 PC",
+            "+300 XP Fishing",
+            "8x Experience Bottle",
+            "1x Nautilus Shell"
+          ]
+        },
+        {
+          "rank": "Hạng #2",
+          "rewards": [
+            "750 PC",
+            "+200 XP Fishing",
+            "5x Experience Bottle"
+          ]
+        },
+        {
+          "rank": "Hạng #3",
+          "rewards": [
+            "450 PC",
+            "+120 XP Fishing",
+            "3x Experience Bottle"
+          ]
+        },
+        {
+          "rank": "Tham gia",
+          "rewards": [
+            "100 PC",
+            "+60 XP Fishing"
+          ]
+        }
+      ]
+    }
+  }
+}

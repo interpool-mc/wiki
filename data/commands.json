@@ -1,0 +1,257 @@
+{
+  "total": 37,
+  "aliases": [
+    {
+      "alias": "/city",
+      "target": "essentials:warp city"
+    },
+    {
+      "alias": "/dat",
+      "target": "plotme $1-"
+    },
+    {
+      "alias": "/daily",
+      "target": "reward"
+    },
+    {
+      "alias": "/quest",
+      "target": "questgui $1-"
+    },
+    {
+      "alias": "/nv",
+      "target": "questgui $1-"
+    },
+    {
+      "alias": "/wiki",
+      "target": "menu open info"
+    },
+    {
+      "alias": "/sell",
+      "target": "economyshopgui:sellall $1-"
+    }
+  ],
+  "commands": [
+    {
+      "category": "Điều hướng & Thông tin",
+      "command": "/menu",
+      "aliases": "-",
+      "description": "Mở Menu trung tâm InterpoolSMP (Skills, Quests, Daily, WP, Wish, AH, Shop, Wiki)."
+    },
+    {
+      "category": "Điều hướng & Thông tin",
+      "command": "/wiki",
+      "aliases": "/menu open info",
+      "description": "Xem đường dẫn và thông tin trang Wiki chính thức trên GitHub Pages."
+    },
+    {
+      "category": "Điều hướng & Thông tin",
+      "command": "/spawn",
+      "aliases": "-",
+      "description": "Quay về điểm khởi đầu an toàn của máy chủ."
+    },
+    {
+      "category": "Điều hướng & Thông tin",
+      "command": "/back",
+      "aliases": "-",
+      "description": "Quay lại vị trí dịch chuyển hoặc vị trí tử vong trước đó."
+    },
+    {
+      "category": "Điều hướng & Thông tin",
+      "command": "/rules",
+      "aliases": "-",
+      "description": "Hiển thị nội quy sinh tồn cơ bản của InterpoolSMP."
+    },
+    {
+      "category": "Skill & Nhiệm vụ",
+      "command": "/skills",
+      "aliases": "/sk",
+      "description": "Mở giao diện 5 Skill AuraSkills (Mining, Fishing, Hunting, Farming, Foraging)."
+    },
+    {
+      "category": "Skill & Nhiệm vụ",
+      "command": "/quest",
+      "aliases": "/nv, /quests",
+      "description": "Mở GUI nhiệm vụ hợp nhất 3 nhánh: 7 Tân thủ · 9 Hàng ngày 5-3-1 · 20 Skill Quests."
+    },
+    {
+      "category": "Đào mỏ & Phù phép",
+      "command": "/minechest stats",
+      "aliases": "-",
+      "description": "Kiểm tra số Rương Kho Báu Mỏ đã mở trong ngày và tiến độ cap Sử Thi."
+    },
+    {
+      "category": "Đào mỏ & Phù phép",
+      "command": "/eenchants list",
+      "aliases": "-",
+      "description": "Mở danh mục phù phép mở rộng từ ExcellentEnchants 5.4+."
+    },
+    {
+      "category": "Câu cá",
+      "command": "/emf top",
+      "aliases": "/emf",
+      "description": "Xem bảng xếp hạng giải đấu câu cá EvenMoreFish (diễn ra mỗi 2 giờ)."
+    },
+    {
+      "category": "Câu cá",
+      "command": "/emf shop",
+      "aliases": "-",
+      "description": "Bán cá Original EvenMoreFish đổi PoolCoin."
+    },
+    {
+      "category": "Kinh tế & Chợ /ah",
+      "command": "/bal",
+      "aliases": "/money",
+      "description": "Kiểm tra số dư PoolCoin (PC) hiện tại."
+    },
+    {
+      "category": "Kinh tế & Chợ /ah",
+      "command": "/shop",
+      "aliases": "-",
+      "description": "Mở cửa hàng giá neo EconomyShopGUI (5 danh mục)."
+    },
+    {
+      "category": "Kinh tế & Chợ /ah",
+      "command": "/sell",
+      "aliases": "/economyshopgui:sellall",
+      "description": "Bán nhanh vật phẩm trên tay hoặc trong túi vào cửa hàng giá neo."
+    },
+    {
+      "category": "Kinh tế & Chợ /ah",
+      "command": "/ah",
+      "aliases": "/cho, /pa",
+      "description": "Mở sàn đấu giá người chơi PlayerAuctions (phí đăng 2%, thuế 6%)."
+    },
+    {
+      "category": "Kinh tế & Chợ /ah",
+      "command": "/ah sell <giá>",
+      "aliases": "-",
+      "description": "Đăng bán vật phẩm đang cầm lên sàn đấu giá (tối thiểu 10 PC, phí tối thiểu 25 PC)."
+    },
+    {
+      "category": "Kinh tế & Chợ /ah",
+      "command": "/ah cancel",
+      "aliases": "/ah managing",
+      "description": "Gỡ vật phẩm đang treo bán (Unsell) và chuyển về kho thu hồi."
+    },
+    {
+      "category": "Kinh tế & Chợ /ah",
+      "command": "/ah collect",
+      "aliases": "-",
+      "description": "Nhận lại vật phẩm đã gỡ bán hoặc hết hạn trên sàn /ah (giữ 7 ngày)."
+    },
+    {
+      "category": "Cầu nguyện & Danh hiệu",
+      "command": "/wish",
+      "aliases": "/gacha, /caunguyen, /quay",
+      "description": "Mở Banner Hợp Nhất hằng ngày (1.500 PC/lượt, làm mới pool 00:00, sách & đồ đa phù phép)."
+    },
+    {
+      "category": "Cầu nguyện & Danh hiệu",
+      "command": "/wish pool",
+      "aliases": "/wish details",
+      "description": "Xem nhanh toàn bộ pool 5★ / 4★ / 3★ đang xoay vòng trong ngày."
+    },
+    {
+      "category": "Cầu nguyện & Danh hiệu",
+      "command": "/tags",
+      "aliases": "-",
+      "description": "Chọn và trang bị danh hiệu đã mở khóa (Shop PC, Skill Lv 50, Gacha 5★)."
+    },
+    {
+      "category": "Điểm danh & Waypoint",
+      "command": "/daily",
+      "aliases": "/reward",
+      "description": "Mở bảng điểm danh chuỗi 7 ngày (làm mới 00:00 Asia/Ho_Chi_Minh)."
+    },
+    {
+      "category": "Điểm danh & Waypoint",
+      "command": "/wp",
+      "aliases": "-",
+      "description": "Mở menu quản lý, mua (50 PC) và xem hướng dẫn Khối Waypoint dịch chuyển."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/city",
+      "aliases": "/warp city",
+      "description": "Dịch chuyển tới dimension Interpool City (an toàn, tắt PvP & quái)."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/muadat [x] [z]",
+      "aliases": "/buyland, /buyplot",
+      "description": "Mua lô đất 32×32 theo tọa độ hoặc chat; trợ giá 70% mảnh đầu còn 1.500 PC."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme auto",
+      "aliases": "/dat auto",
+      "description": "Tự động tìm và mua lô đất trống gần nhất (5.000 PC; mảnh đầu 1.500 PC)."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme claim",
+      "aliases": "/dat claim",
+      "description": "Mua lô đất trống đang đứng trong Interpool City."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme home",
+      "aliases": "/dat home",
+      "description": "Dịch chuyển thẳng về lô đất của bạn trong /city."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme merge",
+      "aliases": "/dat merge",
+      "description": "Gộp lô đất kề nhau cùng chủ (2.500 PC, yêu cầu Veteran+)."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme add <tên>",
+      "aliases": "/dat add",
+      "description": "Cấp quyền xây dựng chung Co-op trên lô đất."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme remove <tên>",
+      "aliases": "/dat remove",
+      "description": "Thu hồi quyền xây dựng của người chơi trên lô đất."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme deny <tên>",
+      "aliases": "/dat deny",
+      "description": "Cấm người chơi bước vào lô đất."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme info",
+      "aliases": "/dat info",
+      "description": "Xem chủ sở hữu, ID và trạng thái lô đất đang đứng."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme clear",
+      "aliases": "/dat clear",
+      "description": "Dọn sạch công trình trên lô đất để xây lại (500 PC)."
+    },
+    {
+      "category": "Khu Đô Thị Interpool City (/city)",
+      "command": "/plotme dispose",
+      "aliases": "/dat dispose",
+      "description": "Trả lại lô đất cho hệ thống (không hoàn tiền)."
+    },
+    {
+      "category": "Hỗ trợ Bedrock",
+      "command": "/geyser offhand",
+      "aliases": "-",
+      "description": "Đổi vật phẩm sang tay phụ cho người chơi Bedrock (khi bật Crossplay)."
+    },
+    {
+      "category": "Hỗ trợ Bedrock",
+      "command": "/geyser tooltips",
+      "aliases": "-",
+      "description": "Bật/tắt mô tả chi tiết vật phẩm cho người chơi Bedrock."
+    }
+  ]
+}

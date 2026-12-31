@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5 Skill &amp; Câu cá Original — InterpoolSMP Wiki</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="skills">
+  <div class="mobile-topbar">
+    <a class="mobile-brand" href="index.html">
+      <img src="assets/logo.jpg" alt="InterpoolSMP">
+      <span>InterpoolSMP</span>
+    </a>
+    <button id="menu-toggle" class="btn" type="button" aria-expanded="false" aria-controls="deck-sidebar">Mở menu</button>
+  </div>
+
+  <div class="wiki-shell">
+    <aside id="deck-sidebar" class="deck-sidebar">
+      <div>
+        <a class="brand-lockup" href="index.html">
+          <img src="assets/logo.jpg" alt="InterpoolSMP">
+          <span>
+            <span class="brand-name">InterpoolSMP</span>
+            <span class="brand-sub">PaperMC 1.21.11 · PikaMC</span>
+          </span>
+        </a>
+        <nav class="deck-nav" aria-label="Điều hướng chính">
+          <a href="index.html">Trang chủ</a>
+          <a class="active" href="skills.html">5 Skill &amp; Câu cá</a>
+          <a href="quests.html">Quest Hợp nhất (36)</a>
+          <a href="mining-enchants.html">Rương Mỏ &amp; Phù phép</a>
+          <a href="features.html">Tính năng &amp; Lệnh</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-console">
+        <div class="status-row">
+          <span id="status-dot" class="status-dot"></span>
+          <span id="status-text">Đang kiểm tra trạng thái</span>
+        </div>
+        <div class="server-address">
+          <div class="server-address-host" data-server-ip>interpool.pikamc.vn:25340</div>
+          <div class="server-address-meta">PaperMC 1.21.11 · Bedrock port <span data-bedrock-port>25340</span></div>
+        </div>
+        <button class="btn btn-accent btn-block" type="button" data-copy-ip>Sao chép IP</button>
+        <button id="theme-toggle" class="btn btn-block" type="button">Chuyển nền sáng</button>
+      </div>
+    </aside>
+
+    <main class="deck-main">
+      <header class="hero-chamber">
+        <h1>Hệ thống 5 Skill AuraSkills &amp; Câu cá Original</h1>
+        <p class="lead-copy">Mở giao diện trong game bằng lệnh <code>/skills</code>. InterpoolSMP chỉ bật đúng <strong>5 kỹ năng cốt lõi (Lv 1–50)</strong>: <code>Mining</code>, <code>Fishing</code>, <code>Hunting</code>, <code>Farming</code> và <code>Foraging</code>. Toàn bộ nguồn XP đã phân tầng theo độ hiếm và có cơ chế chống farm tự động.</p>
+      </header>
+
+      <section class="page-block">
+        <h2 class="section-heading">Chọn kỹ năng để tra cứu XP &amp; Perk</h2>
+        <div class="filter-toolbar">
+          <div id="skill-tabs" class="chip-group"></div>
+          <input id="skill-source-search" class="search-input" type="search" placeholder="Tìm block, quặng, quái, cây...">
+        </div>
+        <div id="skill-summary"></div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="section-heading">Bảng phân tầng XP theo nguồn</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Nguồn (Material / Entity)</th>
+                <th>Phân tầng độ hiếm</th>
+                <th>XP nhận</th>
+                <th>Quy tắc chống farm</th>
+              </tr>
+            </thead>
+            <tbody id="skill-sources-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="section-heading">Mốc thưởng &amp; Perk Lv 10–50</h2>
+        <div id="skill-milestones" class="grid-3"></div>
+      </section>
+
+      <section id="fishing-original" class="page-block">
+        <h2 class="section-heading">
+          <span>Câu cá Original (EvenMoreFish v2.x)</span>
+          <span class="sub-meta">Giữ nguyên 100% loài cá &amp; độ hiếm mặc định</span>
+        </h2>
+        <div class="card card-accent">
+          <p>InterpoolSMP giữ nguyên <strong>100% danh sách loài cá, tên gọi và bậc độ hiếm mặc định (Original)</strong> của plugin <code>EvenMoreFish v2.x</code>, không ghi đè danh sách tùy biến. Khi câu được cá theo từng bậc rarity, người chơi được cộng trực tiếp XP vào Skill <strong>Fishing</strong> theo bảng dưới đây (áp dụng qua quy trình <em>Generate-Then-Merge</em>).</p>
+          <div id="fishing-comp-meta" style="margin-top:10px"></div>
+        </div>
+
+        <div class="grid-2" style="margin-top:14px">
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Bậc độ hiếm (Original)</th>
+                  <th>Mã tích hợp native</th>
+                  <th>XP Fishing</th>
+                </tr>
+              </thead>
+              <tbody id="fishing-xp-body"></tbody>
+            </table>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Hạng giải đấu (2h/lần)</th>
+                  <th>Phần thưởng</th>
+                </tr>
+              </thead>
+              <tbody id="fishing-comp-rewards"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <footer class="deck-footer">
+        <span>Đồng bộ từ <code>server/plugins/AuraSkills/</code> &amp; <code>EvenMoreFish/</code>.</span>
+        <span>PaperMC 1.21.11 · GitHub Pages.</span>
+      </footer>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

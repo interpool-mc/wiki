@@ -1,0 +1,748 @@
+{
+  "command": "/quest (alias: /nv, /questgui)",
+  "counts": {
+    "total": 36,
+    "starter": 7,
+    "daily": 9,
+    "dailyEasy": 5,
+    "dailyMedium": 3,
+    "dailyHard": 1,
+    "skills": 20
+  },
+  "branches": [
+    {
+      "id": "starter",
+      "name": "★ Nhánh 1: Quest Tân Thủ (7 bước)",
+      "summary": [
+        "Chuỗi 7 nhiệm vụ nhập môn InterpoolSMP:",
+        "▸ Chặt gỗ · Khai thác · Câu cá · Săn quái",
+        "▸ Tốt nghiệp nhận 2x Vé Thủy Triều (/wish)!",
+        ""
+      ]
+    },
+    {
+      "id": "daily",
+      "name": "☀ Nhánh 2: 9 Quest Hàng Ngày (5-3-1)",
+      "summary": [
+        "▸ 5 Quest Dễ (làm lại mỗi 24h)",
+        "▸ 3 Quest Trung Bình (thưởng XP & vật phẩm)",
+        "▸ 1 Quest Khó (thưởng 1x Vé /wish & XP lớn!)",
+        ""
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "⚒ Nhánh 3: Quest Theo 5 Kỹ Năng",
+      "summary": [
+        "20 mốc tiến độ riêng cho 5 Skill:",
+        "Mining · Fishing · Hunting · Farming · Foraging",
+        "Thưởng trực tiếp XP của đúng Skill đó!",
+        ""
+      ]
+    }
+  ],
+  "quests": [
+    {
+      "id": "starter_01",
+      "branch": "starter",
+      "subGroup": "starter",
+      "subLabel": "Tân thủ",
+      "name": "[Tân Thủ 1/7] Hồ Sơ Nhập Môn",
+      "sortOrder": 1,
+      "icon": "COMPASS",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Chặt 8 khúc gỗ Sồi (OAK_LOG).",
+        "Gợi ý: thử /menu & /daily!"
+      ],
+      "rewards": [
+        "400 PC",
+        "8x Cá hồi nướng"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "starter_02",
+      "branch": "starter",
+      "subGroup": "starter",
+      "subLabel": "Tân thủ",
+      "name": "[Tân Thủ 2/7] Hành Trang Thám Hiểm",
+      "sortOrder": 2,
+      "icon": "LODESTONE",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Khai thác 16 khối Đá (STONE).",
+        "Yêu cầu: hoàn thành Tân Thủ 1/7"
+      ],
+      "rewards": [
+        "500 PC"
+      ],
+      "commandsCount": 1
+    },
+    {
+      "id": "starter_03",
+      "branch": "starter",
+      "subGroup": "starter",
+      "subLabel": "Tân thủ",
+      "name": "[Tân Thủ 3/7] Khai Mở Kỹ Năng",
+      "sortOrder": 3,
+      "icon": "EXPERIENCE_BOTTLE",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Đào 8 quặng Than (COAL_ORE).",
+        "Yêu cầu: hoàn thành Tân Thủ 2/7"
+      ],
+      "rewards": [
+        "500 PC",
+        "+150 XP Mining"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "starter_04",
+      "branch": "starter",
+      "subGroup": "starter",
+      "subLabel": "Tân thủ",
+      "name": "[Tân Thủ 4/7] Săn Kho Báu Mỏ",
+      "sortOrder": 4,
+      "icon": "IRON_PICKAXE",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Đào 8 quặng Than & 8 quặng Sắt.",
+        "Yêu cầu: hoàn thành Tân Thủ 3/7"
+      ],
+      "rewards": [
+        "700 PC",
+        "+250 XP Mining"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "starter_05",
+      "branch": "starter",
+      "subGroup": "starter",
+      "subLabel": "Tân thủ",
+      "name": "[Tân Thủ 5/7] Cần Thủ Tân Binh",
+      "sortOrder": 5,
+      "icon": "FISHING_ROD",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Câu 5 con cá bất kỳ (Original /emf).",
+        "Yêu cầu: hoàn thành Tân Thủ 4/7"
+      ],
+      "rewards": [
+        "600 PC",
+        "+200 XP Fishing"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "starter_06",
+      "branch": "starter",
+      "subGroup": "starter",
+      "subLabel": "Tân thủ",
+      "name": "[Tân Thủ 6/7] Thợ Săn Giao Thương",
+      "sortOrder": 6,
+      "icon": "GOLD_INGOT",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Tiêu diệt 4 Zombie & 4 Skeleton.",
+        "Yêu cầu: hoàn thành Tân Thủ 5/7"
+      ],
+      "rewards": [
+        "600 PC",
+        "8x Chai EXP"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "starter_07",
+      "branch": "starter",
+      "subGroup": "starter",
+      "subLabel": "Tân thủ",
+      "name": "[Tân Thủ 7/7] Tốt Nghiệp Đặc Vụ InterpoolSMP",
+      "sortOrder": 7,
+      "icon": "NETHER_STAR",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Đào 10 quặng Sắt & 6 quặng Vàng.",
+        "Yêu cầu: hoàn thành Tân Thủ 6/7"
+      ],
+      "rewards": [
+        "1.500 PC",
+        "2x Vé Thủy Triều (/wish)",
+        "+150 XP cho cả 5 Skill"
+      ],
+      "commandsCount": 7
+    },
+    {
+      "id": "daily_e1",
+      "branch": "daily",
+      "subGroup": "easy",
+      "subLabel": "Dễ",
+      "name": "[Hàng Ngày - Dễ] Luyện Tay Thợ Mỏ",
+      "sortOrder": 8,
+      "icon": "COAL",
+      "repeatable": true,
+      "cooldownMinutes": 1440,
+      "objectives": [
+        "Đào 12 quặng Than & 8 quặng Đồng.",
+        "Làm mới sau mỗi 24 giờ"
+      ],
+      "rewards": [
+        "250 PC",
+        "+120 XP Mining"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "daily_e2",
+      "branch": "daily",
+      "subGroup": "easy",
+      "subLabel": "Dễ",
+      "name": "[Hàng Ngày - Dễ] Mẻ Cá Buổi Sáng",
+      "sortOrder": 9,
+      "icon": "COD",
+      "repeatable": true,
+      "cooldownMinutes": 1440,
+      "objectives": [
+        "Câu 5 con cá bất kỳ.",
+        "Làm mới sau mỗi 24 giờ"
+      ],
+      "rewards": [
+        "250 PC",
+        "+120 XP Fishing"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "daily_e3",
+      "branch": "daily",
+      "subGroup": "easy",
+      "subLabel": "Dễ",
+      "name": "[Hàng Ngày - Dễ] Tuần Tra Đêm",
+      "sortOrder": 10,
+      "icon": "ROTTEN_FLESH",
+      "repeatable": true,
+      "cooldownMinutes": 1440,
+      "objectives": [
+        "Tiêu diệt 6 Zombie & 6 Skeleton.",
+        "Làm mới sau mỗi 24 giờ"
+      ],
+      "rewards": [
+        "250 PC",
+        "+120 XP Hunting"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "daily_e4",
+      "branch": "daily",
+      "subGroup": "easy",
+      "subLabel": "Dễ",
+      "name": "[Hàng Ngày - Dễ] Thu Hoạch Đầu Ngày",
+      "sortOrder": 11,
+      "icon": "WHEAT",
+      "repeatable": true,
+      "cooldownMinutes": 1440,
+      "objectives": [
+        "Thu hoạch 32 Lúa mì (WHEAT).",
+        "Làm mới sau mỗi 24 giờ"
+      ],
+      "rewards": [
+        "250 PC",
+        "+120 XP Farming"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "daily_e5",
+      "branch": "daily",
+      "subGroup": "easy",
+      "subLabel": "Dễ",
+      "name": "[Hàng Ngày - Dễ] Đốn Củi Chuẩn Bị",
+      "sortOrder": 12,
+      "icon": "OAK_LOG",
+      "repeatable": true,
+      "cooldownMinutes": 1440,
+      "objectives": [
+        "Chặt 32 khúc gỗ Sồi (OAK_LOG).",
+        "Làm mới sau mỗi 24 giờ"
+      ],
+      "rewards": [
+        "250 PC",
+        "+120 XP Foraging"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "daily_m1",
+      "branch": "daily",
+      "subGroup": "medium",
+      "subLabel": "Trung bình",
+      "name": "[Hàng Ngày - Trung Bình] Địa Chất Tầng Sâu",
+      "sortOrder": 13,
+      "icon": "RAW_GOLD",
+      "repeatable": true,
+      "cooldownMinutes": 1440,
+      "objectives": [
+        "Đào 12 Sắt, 8 Redstone Deepslate & 4 Vàng.",
+        "Làm mới sau mỗi 24 giờ"
+      ],
+      "rewards": [
+        "600 PC",
+        "+320 XP Mining & 4x Chai EXP"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "daily_m2",
+      "branch": "daily",
+      "subGroup": "medium",
+      "subLabel": "Trung bình",
+      "name": "[Hàng Ngày - Trung Bình] Săn Cá Hạng Khá",
+      "sortOrder": 14,
+      "icon": "SALMON",
+      "repeatable": true,
+      "cooldownMinutes": 1440,
+      "objectives": [
+        "Câu 12 con cá bất kỳ.",
+        "Làm mới sau mỗi 24 giờ"
+      ],
+      "rewards": [
+        "650 PC",
+        "+350 XP Fishing & 1x Vỏ Nautilus"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "daily_m3",
+      "branch": "daily",
+      "subGroup": "medium",
+      "subLabel": "Trung bình",
+      "name": "[Hàng Ngày - Trung Bình] Diệt Quái Nguy Hiểm",
+      "sortOrder": 15,
+      "icon": "IRON_SWORD",
+      "repeatable": true,
+      "cooldownMinutes": 1440,
+      "objectives": [
+        "Diệt 6 Creeper, 4 Enderman & 5 Drowned.",
+        "Làm mới sau mỗi 24 giờ"
+      ],
+      "rewards": [
+        "650 PC",
+        "+350 XP Hunting & 8x Cà rốt vàng"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "daily_h1",
+      "branch": "daily",
+      "subGroup": "hard",
+      "subLabel": "Khó",
+      "name": "[Hàng Ngày - Khó] Đại Nhiệm Vụ Interpool",
+      "sortOrder": 16,
+      "icon": "NETHER_STAR",
+      "repeatable": true,
+      "cooldownMinutes": 1440,
+      "objectives": [
+        "Đào 4 Kim cương Deepslate",
+        "Diệt 12 Zombie, 8 Skeleton, 5 Creeper",
+        "Câu 12 con cá bất kỳ"
+      ],
+      "rewards": [
+        "1.800 PC",
+        "1x Vé Thủy Triều (/wish)",
+        "+500 XP Mining & +400 XP Hunting"
+      ],
+      "commandsCount": 4
+    },
+    {
+      "id": "skill_mining_1",
+      "branch": "skills",
+      "subGroup": "mining",
+      "subLabel": "Mining",
+      "name": "[Mining I] Mạch Quặng Bề Mặt",
+      "sortOrder": 17,
+      "icon": "RAW_IRON",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Đào 24 quặng Than & 24 quặng Sắt."
+      ],
+      "rewards": [
+        "500 PC & +350 XP Mining"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "skill_mining_2",
+      "branch": "skills",
+      "subGroup": "mining",
+      "subLabel": "Mining",
+      "name": "[Mining II] Tầng Sâu Deepslate",
+      "sortOrder": 18,
+      "icon": "RAW_GOLD",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Đào 16 Vàng, 20 Redstone Deepslate & 12 Lapis Deepslate.",
+        "Yêu cầu: hoàn thành Mining I"
+      ],
+      "rewards": [
+        "1.200 PC, +850 XP Mining & 8x Chai EXP"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "skill_mining_3",
+      "branch": "skills",
+      "subGroup": "mining",
+      "subLabel": "Mining",
+      "name": "[Mining III] Săn Mạch Kim Cương",
+      "sortOrder": 19,
+      "icon": "DIAMOND",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Đào 20 Kim cương Deepslate & 4 Ngọc lục bảo.",
+        "Yêu cầu: hoàn thành Mining II"
+      ],
+      "rewards": [
+        "2.800 PC, +1.800 XP Mining & 4x Kim cương"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "skill_mining_4",
+      "branch": "skills",
+      "subGroup": "mining",
+      "subLabel": "Mining",
+      "name": "[Mining IV] Thợ Mỏ Vực Thẳm",
+      "sortOrder": 20,
+      "icon": "ANCIENT_DEBRIS",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Khai quật 12 Cổ thạch (ANCIENT_DEBRIS).",
+        "Yêu cầu: hoàn thành Mining III"
+      ],
+      "rewards": [
+        "6.000 PC & +3.500 XP Mining",
+        "2x Vé Thủy Triều (/wish) & 2x Netherite Scrap"
+      ],
+      "commandsCount": 4
+    },
+    {
+      "id": "skill_fishing_1",
+      "branch": "skills",
+      "subGroup": "fishing",
+      "subLabel": "Fishing",
+      "name": "[Fishing I] Mẻ Cá Khởi Đầu",
+      "sortOrder": 21,
+      "icon": "FISHING_ROD",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Câu 15 con cá bất kỳ."
+      ],
+      "rewards": [
+        "500 PC & +350 XP Fishing"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "skill_fishing_2",
+      "branch": "skills",
+      "subGroup": "fishing",
+      "subLabel": "Fishing",
+      "name": "[Fishing II] Cần Thủ Hải Lưu",
+      "sortOrder": 22,
+      "icon": "TROPICAL_FISH",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Câu 40 con cá bất kỳ.",
+        "Yêu cầu: hoàn thành Fishing I"
+      ],
+      "rewards": [
+        "1.200 PC, +850 XP Fishing & 1x Vỏ Nautilus"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "skill_fishing_3",
+      "branch": "skills",
+      "subGroup": "fishing",
+      "subLabel": "Fishing",
+      "name": "[Fishing III] Săn Kho Báu Biển Sâu",
+      "sortOrder": 23,
+      "icon": "NAUTILUS_SHELL",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Câu 80 con cá bất kỳ.",
+        "Yêu cầu: hoàn thành Fishing II"
+      ],
+      "rewards": [
+        "2.800 PC, +1.800 XP Fishing & 2x Vỏ Nautilus"
+      ],
+      "commandsCount": 4
+    },
+    {
+      "id": "skill_fishing_4",
+      "branch": "skills",
+      "subGroup": "fishing",
+      "subLabel": "Fishing",
+      "name": "[Fishing IV] Bậc Thầy Ngư Phủ",
+      "sortOrder": 24,
+      "icon": "HEART_OF_THE_SEA",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Câu 150 con cá bất kỳ.",
+        "Yêu cầu: hoàn thành Fishing III"
+      ],
+      "rewards": [
+        "6.000 PC & +3.500 XP Fishing",
+        "2x Vé Thủy Triều (/wish) & 1x Heart of the Sea"
+      ],
+      "commandsCount": 4
+    },
+    {
+      "id": "skill_hunting_1",
+      "branch": "skills",
+      "subGroup": "hunting",
+      "subLabel": "Hunting",
+      "name": "[Hunting I] Ca Tuần Tra Đêm",
+      "sortOrder": 25,
+      "icon": "IRON_SWORD",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Diệt 15 Zombie, 10 Skeleton & 5 Spider."
+      ],
+      "rewards": [
+        "500 PC & +350 XP Hunting"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "skill_hunting_2",
+      "branch": "skills",
+      "subGroup": "hunting",
+      "subLabel": "Hunting",
+      "name": "[Hunting II] Càn Quét Trung Cấp",
+      "sortOrder": 26,
+      "icon": "CROSSBOW",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Diệt 25 Creeper, 20 Enderman & 15 Blaze.",
+        "Yêu cầu: hoàn thành Hunting I"
+      ],
+      "rewards": [
+        "1.200 PC, +850 XP Hunting & 16x Cà rốt vàng"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "skill_hunting_3",
+      "branch": "skills",
+      "subGroup": "hunting",
+      "subLabel": "Hunting",
+      "name": "[Hunting III] Trừng Phạt Hầm Ngục",
+      "sortOrder": 27,
+      "icon": "WITHER_SKELETON_SKULL",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Diệt 40 Guardian, 30 Wither Skeleton, 15 Ghast & 15 Drowned.",
+        "Yêu cầu: hoàn thành Hunting II"
+      ],
+      "rewards": [
+        "2.800 PC, +1.800 XP Hunting & 12x Chai EXP"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "skill_hunting_4",
+      "branch": "skills",
+      "subGroup": "hunting",
+      "subLabel": "Hunting",
+      "name": "[Hunting IV] Sát Thủ Đại Dương",
+      "sortOrder": 28,
+      "icon": "TRIDENT",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Hạ gục 2 Elder Guardian & 1 Wither.",
+        "Yêu cầu: hoàn thành Hunting III"
+      ],
+      "rewards": [
+        "6.000 PC & +3.500 XP Hunting",
+        "2x Vé Thủy Triều (/wish) & 1x Đinh Ba"
+      ],
+      "commandsCount": 4
+    },
+    {
+      "id": "skill_farming_1",
+      "branch": "skills",
+      "subGroup": "farming",
+      "subLabel": "Farming",
+      "name": "[Farming I] Mùa Vụ Khởi Nghiệp",
+      "sortOrder": 29,
+      "icon": "WHEAT",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Thu hoạch 64 Lúa mì & 32 Cà rốt."
+      ],
+      "rewards": [
+        "500 PC & +350 XP Farming"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "skill_farming_2",
+      "branch": "skills",
+      "subGroup": "farming",
+      "subLabel": "Farming",
+      "name": "[Farming II] Nông Trại Thủy Sinh",
+      "sortOrder": 30,
+      "icon": "SUGAR_CANE",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Thu hoạch 96 Mía, 32 Dưa hấu & 32 Bí ngô.",
+        "Yêu cầu: hoàn thành Farming I"
+      ],
+      "rewards": [
+        "1.200 PC, +850 XP Farming & 32x Bột xương"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "skill_farming_3",
+      "branch": "skills",
+      "subGroup": "farming",
+      "subLabel": "Farming",
+      "name": "[Farming III] Vườn Ươm Đặc Sản",
+      "sortOrder": 31,
+      "icon": "NETHER_WART",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Thu hoạch 160 Nether Wart, 48 Dưa hấu & 48 Bí ngô.",
+        "Yêu cầu: hoàn thành Farming II"
+      ],
+      "rewards": [
+        "2.800 PC, +1.800 XP Farming & 16x Dưa biển"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "skill_farming_4",
+      "branch": "skills",
+      "subGroup": "farming",
+      "subLabel": "Farming",
+      "name": "[Farming IV] Điền Chủ Thủy Sinh",
+      "sortOrder": 32,
+      "icon": "AXOLOTL_BUCKET",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Thu hoạch 256 Nether Wart, 16 Chorus Flower & 48 Bí ngô.",
+        "Yêu cầu: hoàn thành Farming III"
+      ],
+      "rewards": [
+        "6.000 PC & +3.500 XP Farming",
+        "2x Vé Thủy Triều (/wish) & 1x Xô Axolotl"
+      ],
+      "commandsCount": 4
+    },
+    {
+      "id": "skill_foraging_1",
+      "branch": "skills",
+      "subGroup": "foraging",
+      "subLabel": "Foraging",
+      "name": "[Foraging I] Đốn Gỗ Đầu Mùa",
+      "sortOrder": 33,
+      "icon": "OAK_LOG",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Chặt 64 gỗ Sồi & 32 gỗ Bạch dương."
+      ],
+      "rewards": [
+        "500 PC & +350 XP Foraging"
+      ],
+      "commandsCount": 2
+    },
+    {
+      "id": "skill_foraging_2",
+      "branch": "skills",
+      "subGroup": "foraging",
+      "subLabel": "Foraging",
+      "name": "[Foraging II] Đước & Anh Đào",
+      "sortOrder": 34,
+      "icon": "CHERRY_LOG",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Chặt 64 Dark Oak, 48 Đước & 48 Anh đào.",
+        "Yêu cầu: hoàn thành Foraging I"
+      ],
+      "rewards": [
+        "1.200 PC, +850 XP Foraging & 8x Chai EXP"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "skill_foraging_3",
+      "branch": "skills",
+      "subGroup": "foraging",
+      "subLabel": "Foraging",
+      "name": "[Foraging III] Rừng Sồi Nhợt & Nether",
+      "sortOrder": 35,
+      "icon": "PALE_OAK_LOG",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Chặt 80 Pale Oak, 80 Crimson Stem & 80 Warped Stem.",
+        "Yêu cầu: hoàn thành Foraging II"
+      ],
+      "rewards": [
+        "2.800 PC, +1.800 XP Foraging & 16x Đèn lồng"
+      ],
+      "commandsCount": 3
+    },
+    {
+      "id": "skill_foraging_4",
+      "branch": "skills",
+      "subGroup": "foraging",
+      "subLabel": "Foraging",
+      "name": "[Foraging IV] Thần Rừng Terralith",
+      "sortOrder": 36,
+      "icon": "DIAMOND_AXE",
+      "repeatable": false,
+      "cooldownMinutes": 0,
+      "objectives": [
+        "Chặt 120 Sồi, 100 Vân sam, 100 Dark Oak & 80 Anh đào.",
+        "Yêu cầu: hoàn thành Foraging III"
+      ],
+      "rewards": [
+        "6.000 PC & +3.500 XP Foraging",
+        "2x Vé Thủy Triều (/wish) & 32x Sea Lantern"
+      ],
+      "commandsCount": 4
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quest Hợp nhất 1 GUI (36 Nhiệm vụ) — InterpoolSMP Wiki</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="quests">
+  <div class="mobile-topbar">
+    <a class="mobile-brand" href="index.html">
+      <img src="assets/logo.jpg" alt="InterpoolSMP">
+      <span>InterpoolSMP</span>
+    </a>
+    <button id="menu-toggle" class="btn" type="button" aria-expanded="false" aria-controls="deck-sidebar">Mở menu</button>
+  </div>
+
+  <div class="wiki-shell">
+    <aside id="deck-sidebar" class="deck-sidebar">
+      <div>
+        <a class="brand-lockup" href="index.html">
+          <img src="assets/logo.jpg" alt="InterpoolSMP">
+          <span>
+            <span class="brand-name">InterpoolSMP</span>
+            <span class="brand-sub">PaperMC 1.21.11 · PikaMC</span>
+          </span>
+        </a>
+        <nav class="deck-nav" aria-label="Điều hướng chính">
+          <a href="index.html">Trang chủ</a>
+          <a href="skills.html">5 Skill &amp; Câu cá</a>
+          <a class="active" href="quests.html">Quest Hợp nhất (36)</a>
+          <a href="mining-enchants.html">Rương Mỏ &amp; Phù phép</a>
+          <a href="features.html">Tính năng &amp; Lệnh</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-console">
+        <div class="status-row">
+          <span id="status-dot" class="status-dot"></span>
+          <span id="status-text">Đang kiểm tra trạng thái</span>
+        </div>
+        <div class="server-address">
+          <div class="server-address-host" data-server-ip>interpool.pikamc.vn:25340</div>
+          <div class="server-address-meta">PaperMC 1.21.11 · Bedrock port <span data-bedrock-port>25340</span></div>
+        </div>
+        <button class="btn btn-accent btn-block" type="button" data-copy-ip>Sao chép IP</button>
+        <button id="theme-toggle" class="btn btn-block" type="button">Chuyển nền sáng</button>
+      </div>
+    </aside>
+
+    <main class="deck-main">
+      <header class="hero-chamber">
+        <h1>Hệ thống Quest Hợp nhất 1 GUI (<code>/quest</code>)</h1>
+        <p class="lead-copy">Toàn bộ <strong>36 nhiệm vụ</strong> (alias: <code>/nv</code>, <code>/quests</code>) được gom gọn vào 1 giao diện duy nhất chia thành <strong>3 nhánh</strong>: 7 nhiệm vụ Tân thủ làm lại, <strong>9 nhiệm vụ Hàng ngày (5 Dễ – 3 Trung bình – 1 Khó)</strong> làm mới mỗi 24 giờ, và 20 mốc tiến độ theo 5 Skill. <strong>Không cần nhận quest</strong> — mọi nhiệm vụ đã mở khóa sẽ tự động theo dõi &amp; tự hoàn thành khi đủ điều kiện; <strong>chuột phải</strong> vào thẻ quest để ghim/bỏ ghim lên thanh HUD.</p>
+      </header>
+
+      <section class="page-block">
+        <div id="quest-metrics" class="metric-strip"></div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="section-heading">
+          <span>Tra cứu nhiệm vụ</span>
+          <span id="quest-result-count" class="sub-meta"></span>
+        </h2>
+
+        <div class="filter-toolbar">
+          <div id="quest-branch-tabs" class="chip-group"></div>
+          <input id="quest-search" class="search-input" type="search" placeholder="Tìm theo tên, mục tiêu, phần thưởng...">
+        </div>
+        <div id="quest-sub-tabs" class="chip-group" style="margin-bottom:14px;display:none"></div>
+
+        <div id="quest-grid" class="grid-3"></div>
+      </section>
+
+      <footer class="deck-footer">
+        <span>Đồng bộ tự động từ <code>server/plugins/Quests/quests/</code>.</span>
+        <span>PaperMC 1.21.11 · GitHub Pages.</span>
+      </footer>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

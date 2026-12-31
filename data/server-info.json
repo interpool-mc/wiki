@@ -1,0 +1,115 @@
+{
+  "name": "InterpoolSMP",
+  "subtitle": "Tổ chức Bể bơi Quốc tế — Sinh tồn Kinh tế PaperMC 1.21.11",
+  "version": "PaperMC 1.21.11",
+  "javaVersion": "Java 21",
+  "defaultIp": "interpool.pikamc.vn:25340",
+  "bedrockPort": 25340,
+  "currency": "PoolCoin (PC)",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "stats": {
+    "skillsCount": 5,
+    "questsCount": 36,
+    "dailyQuestsCount": 9,
+    "mineChestTiers": 3,
+    "mineEnchantCount": 3,
+    "excellentEnchantCount": 81,
+    "vanillaEnchantCount": 43,
+    "totalEnchantCount": 127,
+    "bannersCount": 1,
+    "tagsCount": 13,
+    "commandsCount": 37
+  },
+  "pillars": [
+    {
+      "id": "skills",
+      "title": "Hệ thống 5 Skill AuraSkills",
+      "badge": "Lv 1–50",
+      "summary": "Thay thế hoàn toàn mô hình cũ bằng 5 kỹ năng tinh gọn: Mining, Fishing, Hunting, Farming và Foraging. Phân tầng XP theo độ hiếm, perk theo mốc cấp và danh hiệu Lv 50.",
+      "link": "skills.html",
+      "cta": "Xem 5 Skill & XP"
+    },
+    {
+      "id": "quests",
+      "title": "Quest Hợp nhất 1 GUI",
+      "badge": "36 Nhiệm vụ",
+      "summary": "Gom toàn bộ vào duy nhất giao diện /quest với 3 nhánh rõ ràng: 7 Tân thủ làm lại, 9 Hàng ngày theo tỷ lệ 5 Dễ – 3 Trung bình – 1 Khó, và 20 mốc Skill Quests.",
+      "link": "quests.html",
+      "cta": "Tra cứu 36 Quest"
+    },
+    {
+      "id": "fishing",
+      "title": "Câu cá Original + XP Fishing",
+      "badge": "Giải 2h/lần",
+      "summary": "Giữ nguyên 100% danh sách loài cá và độ hiếm mặc định của EvenMoreFish v2.x, kết hợp thưởng XP trực tiếp vào Skill Fishing và giải đấu tự động mỗi 2 giờ.",
+      "link": "skills.html#fishing-original",
+      "cta": "Xem cơ chế Câu cá"
+    },
+    {
+      "id": "minechests",
+      "title": "Rương Kho Báu Mỏ & 3 Phù phép",
+      "badge": "3 Bậc Rương",
+      "summary": "Đào quặng/đá tầng sâu tự nhiên có thể mở GUI Rương Thường, Hiếm hoặc Sử Thi. Chống farm bằng Chunk PDC, chặn Silk Touch và đi kèm 3 phù phép mỏ chuyên biệt.",
+      "link": "mining-enchants.html",
+      "cta": "Khám phá Rương & Phù phép"
+    }
+  ],
+  "retainedFeatures": [
+    {
+      "id": "daily",
+      "cmd": "/daily",
+      "title": "Điểm danh 7 ngày",
+      "desc": "Mở khóa 00:00 mỗi ngày, mốc Ngày 7 thưởng Vé Thủy Triều (/wish) & 2.000 PC."
+    },
+    {
+      "id": "city",
+      "cmd": "/city",
+      "title": "Interpool City",
+      "desc": "Dimension nhà ở an toàn (lô 32×32, tắt PvP/quái), trợ giá 70% mảnh đầu (1.500 PC)."
+    },
+    {
+      "id": "waypoint",
+      "cmd": "/wp",
+      "title": "Khối Waypoint",
+      "desc": "Chế tạo hoặc mua 50 PC, dịch chuyển miễn phí 0 PC giữa các trạm an toàn."
+    },
+    {
+      "id": "wish",
+      "cmd": "/wish",
+      "title": "Cầu Nguyện Gacha",
+      "desc": "1 Banner hợp nhất làm mới pool ngẫu nhiên 00:00 hằng ngày, gồm sách & trang bị đa phù phép."
+    },
+    {
+      "id": "ah",
+      "cmd": "/ah",
+      "title": "Sàn Đấu Giá",
+      "desc": "Phí đăng 2% (min 25 PC), thuế 6%, tích hợp nút Sell & Unsell trên /menu."
+    },
+    {
+      "id": "menu",
+      "cmd": "/menu",
+      "title": "Menu Trung tâm",
+      "desc": "Cổng điều hướng duy nhất kết nối toàn bộ tính năng InterpoolSMP nhanh gọn."
+    },
+    {
+      "id": "enchant",
+      "cmd": "/eenchants",
+      "title": "Phù phép Mở rộng",
+      "desc": "Tổng 127 phù phép: 81 ExcellentEnchants 5.4+, 3 phù phép Mỏ PDC và 43 Vanilla 1.21.11."
+    },
+    {
+      "id": "wiki",
+      "cmd": "/wiki",
+      "title": "Wiki Tĩnh InterpoolSMP",
+      "desc": "Triển khai miễn phí trên GitHub Pages, đồng bộ JSON tự động từ cấu hình server."
+    }
+  ],
+  "rules": [
+    "Tôn trọng cộng đồng, không xúc phạm, quấy rối hay spam chat.",
+    "Cấm gian lận: X-Ray, Fly, KillAura, Auto-Fish, macro câu cá hoặc lạm dụng lỗi nhân bản vật phẩm.",
+    "Không phá hoại công trình, trạm Waypoint hoặc bẫy giết người chơi khác.",
+    "Mọi giao dịch tài sản giá trị cao khuyến nghị thực hiện qua /ah để đảm bảo an toàn và minh bạch.",
+    "Không cố tình lách cơ chế chống farm XP/Rương Mỏ hoặc xây máy farm gây tụt TPS máy chủ.",
+    "Báo cáo lỗi (bug) trực tiếp cho Ban Quản Trị để được hỗ trợ và ghi nhận đóng góp."
+  ]
+}

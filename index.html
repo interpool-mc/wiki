@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InterpoolSMP Wiki — Tổ chức Bể bơi Quốc tế</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <div class="mobile-topbar">
+    <a class="mobile-brand" href="index.html">
+      <img src="assets/logo.jpg" alt="InterpoolSMP">
+      <span>InterpoolSMP</span>
+    </a>
+    <button id="menu-toggle" class="btn" type="button" aria-expanded="false" aria-controls="deck-sidebar">Mở menu</button>
+  </div>
+
+  <div class="wiki-shell">
+    <aside id="deck-sidebar" class="deck-sidebar">
+      <div>
+        <a class="brand-lockup" href="index.html">
+          <img src="assets/logo.jpg" alt="InterpoolSMP">
+          <span>
+            <span class="brand-name">InterpoolSMP</span>
+            <span class="brand-sub">PaperMC 1.21.11 · PikaMC</span>
+          </span>
+        </a>
+        <nav class="deck-nav" aria-label="Điều hướng chính">
+          <a class="active" href="index.html">Trang chủ</a>
+          <a href="skills.html">5 Skill &amp; Câu cá</a>
+          <a href="quests.html">Quest Hợp nhất (36)</a>
+          <a href="mining-enchants.html">Rương Mỏ &amp; Phù phép</a>
+          <a href="features.html">Tính năng &amp; Lệnh</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-console">
+        <div class="status-row">
+          <span id="status-dot" class="status-dot"></span>
+          <span id="status-text">Đang kiểm tra trạng thái</span>
+        </div>
+        <div class="server-address">
+          <div class="server-address-host" data-server-ip>interpool.pikamc.vn:25340</div>
+          <div class="server-address-meta">PaperMC 1.21.11 · Bedrock port <span data-bedrock-port>25340</span></div>
+        </div>
+        <button class="btn btn-accent btn-block" type="button" data-copy-ip>Sao chép IP</button>
+        <button id="theme-toggle" class="btn btn-block" type="button">Chuyển nền sáng</button>
+      </div>
+    </aside>
+
+    <main class="deck-main">
+      <header class="hero-chamber">
+        <svg class="hero-art" viewBox="0 0 920 76" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line x1="0" y1="18" x2="920" y2="18" stroke="#173446" stroke-width="1"/>
+          <line x1="0" y1="38" x2="920" y2="38" stroke="#173446" stroke-width="1"/>
+          <line x1="0" y1="58" x2="920" y2="58" stroke="#173446" stroke-width="1"/>
+          <path d="M0 48 C95 16 190 70 285 38 C380 8 475 62 570 32 C665 6 760 60 855 28 C885 20 905 24 920 22" stroke="#7CE8FF" stroke-width="2.5" stroke-linecap="square"/>
+          <path d="M0 60 C115 40 225 74 340 48 C455 24 565 68 680 42 C795 18 860 56 920 42" stroke="#38B6D6" stroke-width="1.5" stroke-opacity="0.7" stroke-linecap="square"/>
+          <rect x="281" y="34" width="8" height="8" fill="#7CE8FF"/>
+          <rect x="566" y="28" width="8" height="8" fill="#7CE8FF"/>
+          <rect x="851" y="24" width="8" height="8" fill="#7CE8FF"/>
+        </svg>
+        <h1>Tổ chức Bể bơi Quốc tế — InterpoolSMP</h1>
+        <p class="lead-copy">Máy chủ Minecraft sinh tồn kinh tế <strong>PoolCoin (PC)</strong> chạy trên <strong>PaperMC 1.21.11</strong> tối ưu riêng cho PikaMC. Làm mới toàn diện với 5 Skill AuraSkills, 1 GUI Quest hợp nhất 3 nhánh (36 nhiệm vụ), Câu cá Original EvenMoreFish và Rương Kho Báu Mỏ 3 bậc kèm 3 phù phép chuyên biệt.</p>
+        <div class="hero-actions">
+          <button class="btn btn-accent" type="button" data-copy-ip>Sao chép IP máy chủ</button>
+          <a class="btn" href="skills.html">Khám phá 5 Skill</a>
+          <a class="btn" href="quests.html">Mở danh mục 36 Quest</a>
+          <a class="btn" href="mining-enchants.html">Rương Mỏ &amp; Phù phép</a>
+        </div>
+      </header>
+
+      <section class="page-block">
+        <h2 class="section-heading">Thông số tổng quan InterpoolSMP</h2>
+        <div id="home-metrics" class="metric-strip"></div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="section-heading">4 Trụ cột đổi mới InterpoolSMP</h2>
+        <div id="home-pillars" class="grid-2"></div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="section-heading">
+          <span>7 Tính năng giữ lại &amp; nâng cấp</span>
+          <a href="features.html">Xem hướng dẫn chi tiết →</a>
+        </h2>
+        <div id="home-retained" class="grid-3"></div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="section-heading">Nội quy sinh tồn cơ bản</h2>
+        <ol id="home-rules" class="rules-list"></ol>
+        <div class="info-bar">Người chơi mới chỉ cần gõ <code>/menu</code> để truy cập mọi tính năng, hoặc mở <code>/quest</code> để theo chuỗi 7 nhiệm vụ Tân thủ làm quen nhanh.</div>
+      </section>
+
+      <footer class="deck-footer">
+        <span>InterpoolSMP Wiki · Đồng bộ tự động từ <code>server/plugins/</code>.</span>
+        <span>PaperMC 1.21.11 · Triển khai trên GitHub Pages.</span>
+      </footer>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

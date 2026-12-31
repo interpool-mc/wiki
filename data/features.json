@@ -1,0 +1,3039 @@
+{
+  "menu": {
+    "command": "/menu",
+    "buttons": [
+      "Skills (/skills)",
+      "Quests (/quest)",
+      "Khu Đô Thị (/city)",
+      "Waypoints (/wp)",
+      "Daily (/daily)",
+      "Wish (/wish)",
+      "Đấu giá /ah (+ Sell & Unsell)",
+      "Câu cá (/emf top)",
+      "Phù phép (/eenchants list)",
+      "Cửa hàng (/shop)",
+      "Danh hiệu (/tags)",
+      "Wiki (/wiki)"
+    ]
+  },
+  "city": {
+    "command": "/city",
+    "buyCoordCommand": "/muadat [x] [z]",
+    "alias": "/dat",
+    "worldName": "interpool_city",
+    "plotSize": 32,
+    "pathWidth": 7,
+    "roadHeight": 64,
+    "daysToExpiration": 30,
+    "claimPrice": 5000.0,
+    "firstPlotDiscountPercent": 70.0,
+    "firstPlotNetPrice": 1500,
+    "mergePrice": 2500.0,
+    "mergeMax": 6,
+    "clearPrice": 500.0,
+    "worldBorderDiameter": 2000,
+    "safeRules": "Tắt PvP, tắt quái & động vật, tắt thời tiết, bật keepInventory, vô hiệu hóa cháy nổ; chỉ chủ đất hoặc thành viên cùng tổ đội (/team) mới được mở rương trong plot.",
+    "limits": [
+      {
+        "rank": "Thành viên (member)",
+        "maxPlots": 2,
+        "merge": "Không"
+      },
+      {
+        "rank": "Cựu binh (veteran)",
+        "maxPlots": 4,
+        "merge": "Có (tối đa 4 lô)"
+      },
+      {
+        "rank": "VIP (vip)",
+        "maxPlots": 6,
+        "merge": "Có (tối đa 6 lô)"
+      }
+    ],
+    "quickCommands": [
+      {
+        "cmd": "/city",
+        "desc": "Dịch chuyển tới quảng trường trung tâm Interpool City"
+      },
+      {
+        "cmd": "/muadat [x] [z]",
+        "desc": "Mua lô đất theo tọa độ bất kỳ (trợ giá 70% mảnh đầu)"
+      },
+      {
+        "cmd": "/plotme auto",
+        "desc": "Tự tìm và mua lô đất trống gần nhất"
+      },
+      {
+        "cmd": "/plotme claim",
+        "desc": "Mua lô đất trống đang đứng"
+      },
+      {
+        "cmd": "/plotme home",
+        "desc": "Về lô đất của bạn"
+      },
+      {
+        "cmd": "/plotme merge",
+        "desc": "Gộp lô đất kề nhau cùng chủ (2.500 PC, nhóm Veteran+)"
+      },
+      {
+        "cmd": "/plotme add <tên>",
+        "desc": "Mời bạn bè xây chung trên lô đất"
+      },
+      {
+        "cmd": "/plotme info",
+        "desc": "Xem chủ sở hữu & ID lô đất đang đứng"
+      }
+    ]
+  },
+  "daily": {
+    "command": "/daily (alias: /reward)",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "unlockAfterMidnight": true,
+    "days": [
+      {
+        "day": 1,
+        "rewards": [
+          "250 PC",
+          "8x Cá hồi nướng",
+          "+50 XP Mining"
+        ]
+      },
+      {
+        "day": 2,
+        "rewards": [
+          "400 PC",
+          "4x Chai EXP",
+          "+75 XP Fishing"
+        ]
+      },
+      {
+        "day": 3,
+        "rewards": [
+          "600 PC",
+          "8x Thỏi sắt",
+          "+100 XP Hunting"
+        ]
+      },
+      {
+        "day": 4,
+        "rewards": [
+          "800 PC",
+          "6x Tinh thể lăng trụ",
+          "+125 XP Farming"
+        ]
+      },
+      {
+        "day": 5,
+        "rewards": [
+          "1.000 PC",
+          "2x Kim cương",
+          "+150 XP Foraging"
+        ]
+      },
+      {
+        "day": 6,
+        "rewards": [
+          "1.250 PC",
+          "1x Vỏ Nautilus",
+          "10x Chai EXP"
+        ]
+      },
+      {
+        "day": 7,
+        "rewards": [
+          "2.000 PC",
+          "1x Vé Thủy Triều (/wish)",
+          "4x Kim cương",
+          "1x Vỏ Nautilus & 16x Chai EXP"
+        ]
+      }
+    ]
+  },
+  "waypoint": {
+    "command": "/wp",
+    "buyPrice": 50.0,
+    "teleportCostSameWorld": 0.0,
+    "teleportCostCrossWorld": 0.0,
+    "warmupSeconds": 3,
+    "cooldownSeconds": 5,
+    "allowedWorlds": [
+      "Overworld",
+      "Nether",
+      "The End",
+      "Interpool City"
+    ],
+    "recipe": {
+      "enabled": true,
+      "shape": [
+        "CEC",
+        "PSP",
+        "CDC"
+      ],
+      "ingredients": {
+        "C": "Chiseled Stone Bricks",
+        "E": "Ender Pearl",
+        "P": "Prismarine Crystals",
+        "S": "Sea Lantern",
+        "D": "Diamond"
+      }
+    }
+  },
+  "wish": {
+    "command": "/wish",
+    "rules": {
+      "costPerPull": 1500,
+      "softPity5": 45,
+      "hardPity5": 60,
+      "hardPity4": 10,
+      "baseRate5": 0.8,
+      "baseRate4": 9.8,
+      "stardustOn3": 15,
+      "starglitterOn4": 2,
+      "starglitterOn5": 10,
+      "duplicateTagStarglitter": 25
+    },
+    "banner": {
+      "id": "interpool_daily",
+      "name": "Cầu Nguyện Liên Bể Hằng Ngày",
+      "type": "UNIFIED",
+      "subtitle": "1 Banner hợp nhất · Pool làm mới ngẫu nhiên lúc 00:00 mỗi ngày",
+      "rotationLabel": "Banner Hợp Nhất (Làm Mới 00:00 Hằng Ngày)",
+      "active": true,
+      "costPC": 1500,
+      "catalogCounts": {
+        "star5": 50,
+        "star4": 75,
+        "star3": 12,
+        "total": 137
+      },
+      "featured5": [
+        "★ Cúp Kho Báu Vực Thẳm",
+        "★ Cúp Mạch Quặng Địa Chấn",
+        "★ Rìu Thần Rừng Terralith"
+      ],
+      "featured4": [
+        "✦ Sách Đa Phù Phép: Khai Mỏ Nhanh",
+        "✦ Sách Đa Phù Phép: Tự Nung & Hút Đồ",
+        "✦ Sách Đa Phù Phép: Săn Quái"
+      ],
+      "pool5": [
+        "★ Cúp Kho Báu Vực Thẳm",
+        "★ Cúp Mạch Quặng Địa Chấn",
+        "★ Rìu Thần Rừng Terralith",
+        "★ Cần Câu Leviathan",
+        "★ Cúp Đường Hầm Vực Thẳm",
+        "★ Cúp Mềm Mại Tinh Thể",
+        "★ Cúp Luyện Kim Nóng Chảy",
+        "★ Xẻng Địa Chấn Siêu Tốc",
+        "★ Cuốc Thiên Nhiên Vĩnh Cửu",
+        "★ Cần Câu Hoàng Gia Tự Động",
+        "★ Kiếm Thủy Triều Vực Thẳm",
+        "★ Đinh Ba Đô Đốc Hải Lưu",
+        "★ Chùy Lôi Đình Vực Sâu",
+        "★ Cung Hải Âu Sát Thủ",
+        "★ Kiếm Sấm Sét Thiên Lôi",
+        "★ Kiếm Băng Giá Cực Bắc",
+        "★ Rìu Chiến Tướng Vực Sâu",
+        "★ Chùy Xuyên Giáp Titan",
+        "★ Đinh Ba Sóng Cuốn Đại Dương",
+        "★ Nỏ Lôi Điện Đa Bắn",
+        "★ Mũ Lặn Sâu Leviathan",
+        "★ Giáp Ngực Long Vương",
+        "★ Quần Vững Chãi Vực Thẳm",
+        "★ Ủng Sóng Thần Hải Lưu",
+        "★ Đôi Cánh Đại Bàng Thủy Triều",
+        "★ Mũ No Đủ Chiến Địa",
+        "★ Giáp Ngực Lửa Thiêng Phản Đòn",
+        "★ Giáp Ngực Băng Ảnh Hộ Thân",
+        "★ Ủng Dung Nham Nhảy Cao",
+        "★ Ủng Băng Sương Nhẹ Bước",
+        "★ Sách Đa Phù Phép: Thợ Mỏ Tối Thượng",
+        "★ Sách Đa Phù Phép: Kiếm Sĩ Vực Sâu",
+        "★ Sách Đa Phù Phép: Giáp Thần Hộ Mệnh",
+        "★ Sách Đa Phù Phép: Ngư Phủ Huyền Thoại",
+        "★ Sách Mỏ: Dò Kho Báu III",
+        "★ Sách Mỏ: Mắt Địa Chất III",
+        "★ Sách Đa Phù Phép: Đường Hầm Tối Thượng",
+        "★ Sách Đa Phù Phép: Sát Thủ Sấm Sét",
+        "★ Sách Đa Phù Phép: Cung Rồng Hút Máu",
+        "★ Sách Đa Phù Phép: Nỏ Lôi Khô Héo",
+        "★ Sách Đa Phù Phép: Chùy Gió Thiên Thần",
+        "★ Sách Đa Phù Phép: Thần Tốc Hải Lưu",
+        "★ Danh Hiệu [Thủy Vương Bể Bơi]",
+        "★ Danh Hiệu [Chúa Tể Vực Thẳm]",
+        "★ Danh Hiệu [Đặc Vụ Sao Vàng]",
+        "★ Danh Hiệu [Huyền Thoại Thủy Triều]",
+        "★ Cổ Thạch Ancient Debris (x3)",
+        "★ Thỏi Netherite Nguyên Chất (x2)",
+        "★ Lõi Nặng Heavy Core (x1)",
+        "★ Ngôi Sao Nether Star (x1)"
+      ]
+    },
+    "dailyRotation": {
+      "enabled": true,
+      "timezone": "Asia/Ho_Chi_Minh",
+      "refreshTime": "00:00",
+      "featured5Count": 3,
+      "pool5Count": 3,
+      "featured4Count": 3,
+      "pool4Count": 4,
+      "pool3Count": 6,
+      "avoidRepeatFeatured5": true,
+      "avoidRepeatFeatured4": true,
+      "diversifyCategories": true
+    },
+    "catalog": {
+      "star5": [
+        {
+          "id": "cup_tho_mo_smp",
+          "name": "★ Cúp Kho Báu Vực Thẳm",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "NETHERITE_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Fortune III",
+            "Unbreaking III",
+            "Mending I",
+            "Telekinesis I"
+          ],
+          "enchantCount": 5,
+          "description": "Cúp Netherite 5 phù phép tối ưu khai mỏ & hút thẳng vào túi."
+        },
+        {
+          "id": "cup_mach_quang_dia_chan",
+          "name": "★ Cúp Mạch Quặng Địa Chấn",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "NETHERITE_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Fortune III",
+            "Unbreaking III",
+            "Mending I",
+            "Veinminer III",
+            "Lucky Miner III"
+          ],
+          "enchantCount": 6,
+          "description": "Đào sạch cả mạch quặng kèm tăng XP khai khoáng."
+        },
+        {
+          "id": "riu_than_rung_netherite",
+          "name": "★ Rìu Thần Rừng Terralith",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "NETHERITE_AXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Unbreaking III",
+            "Mending I",
+            "Treefeller I",
+            "Telekinesis I"
+          ],
+          "enchantCount": 5,
+          "description": "Đốn hạ cả thân cây trong 1 nhát & thu thẳng vào túi."
+        },
+        {
+          "id": "can_cau_leviathan",
+          "name": "★ Cần Câu Leviathan",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "FISHING_ROD",
+          "amount": 1,
+          "enchants": [
+            "Luck Of The Sea III",
+            "Lure III",
+            "Unbreaking III",
+            "Mending I",
+            "Double Catch III",
+            "Seasoned Angler III"
+          ],
+          "enchantCount": 6,
+          "description": "Cần câu 6 phù phép đỉnh cao cho Skill Fishing & EvenMoreFish."
+        },
+        {
+          "id": "cup_duong_ham_netherite",
+          "name": "★ Cúp Đường Hầm Vực Thẳm",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "NETHERITE_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Fortune III",
+            "Unbreaking III",
+            "Mending I",
+            "Tunnel III",
+            "Telekinesis I"
+          ],
+          "enchantCount": 6,
+          "description": "Cúp Netherite đào rộng 3×3 kèm hút đồ thẳng vào túi."
+        },
+        {
+          "id": "cup_mem_mai_tinh_the",
+          "name": "★ Cúp Mềm Mại Tinh Thể",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "NETHERITE_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Silk Touch I",
+            "Unbreaking III",
+            "Mending I",
+            "Glass Breaker I",
+            "Haste III"
+          ],
+          "enchantCount": 6,
+          "description": "Cúp Silk Touch phá kính tức thì & đào nhanh Haste III."
+        },
+        {
+          "id": "cup_luyen_kim_netherite",
+          "name": "★ Cúp Luyện Kim Nóng Chảy",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "NETHERITE_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Fortune III",
+            "Unbreaking III",
+            "Mending I",
+            "Smelter I",
+            "Haste III"
+          ],
+          "enchantCount": 6,
+          "description": "Cúp Netherite tự nung quặng & tăng tốc Haste III."
+        },
+        {
+          "id": "xeng_dia_chan_netherite",
+          "name": "★ Xẻng Địa Chấn Siêu Tốc",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "NETHERITE_SHOVEL",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Unbreaking III",
+            "Mending I",
+            "Tunnel III",
+            "Telekinesis I",
+            "Haste III"
+          ],
+          "enchantCount": 6,
+          "description": "Xẻng Netherite đào vùng 3×3 kèm Haste III & Telekinesis."
+        },
+        {
+          "id": "cuoc_thien_nhien_netherite",
+          "name": "★ Cuốc Thiên Nhiên Vĩnh Cửu",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "NETHERITE_HOE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Fortune III",
+            "Unbreaking III",
+            "Mending I",
+            "Replanter I",
+            "Telekinesis I"
+          ],
+          "enchantCount": 6,
+          "description": "Cuốc Netherite tự gieo lại hạt & thu hoạch thẳng vào túi."
+        },
+        {
+          "id": "can_cau_tu_dong_hoang_gia",
+          "name": "★ Cần Câu Hoàng Gia Tự Động",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "FISHING_ROD",
+          "amount": 1,
+          "enchants": [
+            "Luck Of The Sea III",
+            "Lure III",
+            "Unbreaking III",
+            "Mending I",
+            "Auto Reel I",
+            "Survivalist I",
+            "River Master V"
+          ],
+          "enchantCount": 7,
+          "description": "Cần câu tự giật, tự nướng cá & ném xa tối đa."
+        },
+        {
+          "id": "kiem_thuy_trieu_vuc_tham",
+          "name": "★ Kiếm Thủy Triều Vực Thẳm",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "NETHERITE_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Sharpness V",
+            "Looting III",
+            "Sweeping Edge III",
+            "Unbreaking III",
+            "Mending I",
+            "Vampire III",
+            "Nimble I"
+          ],
+          "enchantCount": 7,
+          "description": "Kiếm Netherite 7 phù phép hút máu & tự gom loot cho Hunting."
+        },
+        {
+          "id": "dinh_ba_do_doc",
+          "name": "★ Đinh Ba Đô Đốc Hải Lưu",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "TRIDENT",
+          "amount": 1,
+          "enchants": [
+            "Impaling V",
+            "Loyalty III",
+            "Channeling I",
+            "Unbreaking III",
+            "Mending I",
+            "Infernus III"
+          ],
+          "enchantCount": 6,
+          "description": "Đinh ba 6 phù phép thiêu đốt & dẫn sét săn thủy quái."
+        },
+        {
+          "id": "chuy_loi_dinh_smp",
+          "name": "★ Chùy Lôi Đình Vực Sâu",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "MACE",
+          "amount": 1,
+          "enchants": [
+            "Density V",
+            "Wind Burst II",
+            "Unbreaking III",
+            "Mending I"
+          ],
+          "enchantCount": 4,
+          "description": "Chùy 1.21.11 kết hợp Density V & Wind Burst II."
+        },
+        {
+          "id": "cung_hai_au_sat_thu",
+          "name": "★ Cung Hải Âu Sát Thủ",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "BOW",
+          "amount": 1,
+          "enchants": [
+            "Power V",
+            "Punch II",
+            "Flame I",
+            "Unbreaking III",
+            "Mending I",
+            "Sniper II"
+          ],
+          "enchantCount": 6,
+          "description": "Cung bắn nhanh tầm xa kết hợp Sniper II & Flame."
+        },
+        {
+          "id": "kiem_sam_set_netherite",
+          "name": "★ Kiếm Sấm Sét Thiên Lôi",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "NETHERITE_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Sharpness V",
+            "Fire Aspect II",
+            "Looting III",
+            "Unbreaking III",
+            "Mending I",
+            "Thunder V",
+            "Double Strike II"
+          ],
+          "enchantCount": 7,
+          "description": "Kiếm Netherite giáng sét Thunder V & có tỉ lệ chém đôi."
+        },
+        {
+          "id": "kiem_bang_gia_netherite",
+          "name": "★ Kiếm Băng Giá Cực Bắc",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "NETHERITE_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Sharpness V",
+            "Sweeping Edge III",
+            "Looting III",
+            "Unbreaking III",
+            "Mending I",
+            "Ice Aspect III",
+            "Rage II"
+          ],
+          "enchantCount": 7,
+          "description": "Kiếm đóng băng kẻ địch kèm hiệu ứng cuồng nộ Rage II."
+        },
+        {
+          "id": "riu_chien_tuong_netherite",
+          "name": "★ Rìu Chiến Tướng Vực Sâu",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "NETHERITE_AXE",
+          "amount": 1,
+          "enchants": [
+            "Sharpness V",
+            "Unbreaking III",
+            "Mending I",
+            "Cutter III",
+            "Temper V",
+            "Decapitator II"
+          ],
+          "enchantCount": 6,
+          "description": "Rìu chiến phá giáp, càng yếu càng mạnh & rơi đầu quái."
+        },
+        {
+          "id": "chuy_xuyen_giap_smp",
+          "name": "★ Chùy Xuyên Giáp Titan",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "MACE",
+          "amount": 1,
+          "enchants": [
+            "Breach IV",
+            "Wind Burst III",
+            "Unbreaking III",
+            "Mending I"
+          ],
+          "enchantCount": 4,
+          "description": "Chùy 1.21.11 xuyên 60% giáp kết hợp bật gió Wind Burst III."
+        },
+        {
+          "id": "dinh_ba_song_cuon",
+          "name": "★ Đinh Ba Sóng Cuốn Đại Dương",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "TRIDENT",
+          "amount": 1,
+          "enchants": [
+            "Impaling V",
+            "Riptide III",
+            "Unbreaking III",
+            "Mending I"
+          ],
+          "enchantCount": 4,
+          "description": "Đinh ba lướt sóng trời mưa & xuyên thủng thủy quái."
+        },
+        {
+          "id": "no_loi_dien_smp",
+          "name": "★ Nỏ Lôi Điện Đa Bắn",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "CROSSBOW",
+          "amount": 1,
+          "enchants": [
+            "Quick Charge III",
+            "Multishot I",
+            "Unbreaking III",
+            "Mending I",
+            "Electrified Arrows III",
+            "Sniper II"
+          ],
+          "enchantCount": 6,
+          "description": "Nỏ bắn 3 tia sét cùng lúc cực nhanh & tầm xa."
+        },
+        {
+          "id": "mu_lan_sau_netherite",
+          "name": "★ Mũ Lặn Sâu Leviathan",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "NETHERITE_HELMET",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Respiration III",
+            "Aqua Affinity I",
+            "Unbreaking III",
+            "Mending I",
+            "Night Vision I",
+            "Water Breathing I"
+          ],
+          "enchantCount": 7,
+          "description": "Mũ Netherite nhìn xuyên đêm & thở dưới nước vĩnh viễn."
+        },
+        {
+          "id": "giap_long_vuong_netherite",
+          "name": "★ Giáp Ngực Long Vương",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "NETHERITE_CHESTPLATE",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Unbreaking III",
+            "Mending I",
+            "Dragon Heart V",
+            "Regrowth IV",
+            "Elemental Protection IV"
+          ],
+          "enchantCount": 6,
+          "description": "Giáp ngực Netherite tăng máu tối đa, tự hồi phục & kháng phép."
+        },
+        {
+          "id": "quan_vung_chai_netherite",
+          "name": "★ Quần Vững Chãi Vực Thẳm",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "NETHERITE_LEGGINGS",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Swift Sneak III",
+            "Unbreaking III",
+            "Mending I",
+            "Stopping Force III"
+          ],
+          "enchantCount": 5,
+          "description": "Quần giáp kháng đẩy lùi kèm Swift Sneak III."
+        },
+        {
+          "id": "ung_song_than_netherite",
+          "name": "★ Ủng Sóng Thần Hải Lưu",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "NETHERITE_BOOTS",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Feather Falling IV",
+            "Depth Strider III",
+            "Soul Speed III",
+            "Unbreaking III",
+            "Mending I",
+            "Speed II"
+          ],
+          "enchantCount": 7,
+          "description": "Ủng Netherite 7 phù phép siêu tốc trên cạn lẫn dưới nước."
+        },
+        {
+          "id": "elytra_dai_bang_thuy_trieu",
+          "name": "★ Đôi Cánh Đại Bàng Thủy Triều",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "ELYTRA",
+          "amount": 1,
+          "enchants": [
+            "Unbreaking III",
+            "Mending I",
+            "Soulbound I",
+            "Dragon Heart IV",
+            "Regrowth III",
+            "Hardened II"
+          ],
+          "enchantCount": 6,
+          "description": "Elytra giữ lại khi chết, tăng máu tối đa & tự hồi phục."
+        },
+        {
+          "id": "mu_no_du_netherite",
+          "name": "★ Mũ No Đủ Chiến Địa",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "NETHERITE_HELMET",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Respiration III",
+            "Unbreaking III",
+            "Mending I",
+            "Saturation II",
+            "Night Vision I"
+          ],
+          "enchantCount": 6,
+          "description": "Mũ Netherite tự hồi độ no & nhìn rõ trong bóng đêm."
+        },
+        {
+          "id": "giap_lua_bang_netherite",
+          "name": "★ Giáp Ngực Lửa Thiêng Phản Đòn",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "NETHERITE_CHESTPLATE",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Unbreaking III",
+            "Mending I",
+            "Fire Shield IV",
+            "Hardened II",
+            "Cold Steel III"
+          ],
+          "enchantCount": 6,
+          "description": "Thiêu đốt & làm mệt mỏi kẻ tấn công kèm kháng sát thương."
+        },
+        {
+          "id": "giap_bang_giap_netherite",
+          "name": "★ Giáp Ngực Băng Ảnh Hộ Thân",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "NETHERITE_CHESTPLATE",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Unbreaking III",
+            "Mending I",
+            "Ice Shield III",
+            "Darkness Cloak III",
+            "Soulbound I"
+          ],
+          "enchantCount": 6,
+          "description": "Đóng băng, che mắt kẻ tấn công & giữ giáp khi tử vong."
+        },
+        {
+          "id": "ung_dung_nham_netherite",
+          "name": "★ Ủng Dung Nham Nhảy Cao",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "NETHERITE_BOOTS",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Feather Falling IV",
+            "Unbreaking III",
+            "Mending I",
+            "Flame Walker II",
+            "Jumping II"
+          ],
+          "enchantCount": 6,
+          "description": "Đi trên dung nham Nether & bật nhảy cao vượt địa hình."
+        },
+        {
+          "id": "ung_bang_suong_netherite",
+          "name": "★ Ủng Băng Sương Nhẹ Bước",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "NETHERITE_BOOTS",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Feather Falling IV",
+            "Unbreaking III",
+            "Mending I",
+            "Frost Walker II",
+            "Lightweight I"
+          ],
+          "enchantCount": 6,
+          "description": "Đóng băng mặt nước & bước đi không phá vỡ đất nông nghiệp."
+        },
+        {
+          "id": "sach_toan_nang_tho_mo",
+          "name": "★ Sách Đa Phù Phép: Thợ Mỏ Tối Thượng",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Fortune III",
+            "Unbreaking III",
+            "Mending I",
+            "Veinminer III"
+          ],
+          "enchantCount": 5,
+          "description": "Sách 5 phù phép ghép thẳng lên Cúp trên Đe."
+        },
+        {
+          "id": "sach_toan_nang_kiem_si",
+          "name": "★ Sách Đa Phù Phép: Kiếm Sĩ Vực Sâu",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Sharpness V",
+            "Looting III",
+            "Unbreaking III",
+            "Mending I",
+            "Vampire III",
+            "Wisdom V"
+          ],
+          "enchantCount": 6,
+          "description": "Sách 6 phù phép sát thương, hút máu & tăng XP săn quái."
+        },
+        {
+          "id": "sach_toan_nang_giap_than",
+          "name": "★ Sách Đa Phù Phép: Giáp Thần Hộ Mệnh",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Unbreaking III",
+            "Mending I",
+            "Elemental Protection IV",
+            "Regrowth III"
+          ],
+          "enchantCount": 5,
+          "description": "Sách 5 phù phép phòng thủ & tự hồi máu cho bộ giáp."
+        },
+        {
+          "id": "sach_toan_nang_ngu_phu",
+          "name": "★ Sách Đa Phù Phép: Ngư Phủ Huyền Thoại",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Luck Of The Sea III",
+            "Lure III",
+            "Unbreaking III",
+            "Mending I",
+            "Double Catch III",
+            "Auto Reel I"
+          ],
+          "enchantCount": 6,
+          "description": "Sách 6 phù phép tối đa hóa câu cá & tự giật cần."
+        },
+        {
+          "id": "sach_do_kho_bau_3",
+          "name": "★ Sách Mỏ: Dò Kho Báu III",
+          "rarity": 5,
+          "type": "COMMAND",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Tăng +45% tương đối tỉ lệ xuất hiện Rương Kho Báu Mỏ."
+        },
+        {
+          "id": "sach_mat_dia_chat_3",
+          "name": "★ Sách Mỏ: Mắt Địa Chất III",
+          "rarity": 5,
+          "type": "COMMAND",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Dịch +30% trọng số sang Rương Hiếm & Sử Thi."
+        },
+        {
+          "id": "sach_toan_nang_duong_ham",
+          "name": "★ Sách Đa Phù Phép: Đường Hầm Tối Thượng",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Unbreaking III",
+            "Mending I",
+            "Tunnel III",
+            "Telekinesis I"
+          ],
+          "enchantCount": 5,
+          "description": "Sách 5 phù phép đào 3×3 & hút vật phẩm vào túi."
+        },
+        {
+          "id": "sach_toan_nang_sat_thu_set",
+          "name": "★ Sách Đa Phù Phép: Sát Thủ Sấm Sét",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Sharpness V",
+            "Looting III",
+            "Thunder V",
+            "Double Strike II",
+            "Rage II"
+          ],
+          "enchantCount": 5,
+          "description": "Sách 5 phù phép sát thương bùng nổ kèm tia sét."
+        },
+        {
+          "id": "sach_toan_nang_cung_rong",
+          "name": "★ Sách Đa Phù Phép: Cung Rồng Hút Máu",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Power V",
+            "Flame I",
+            "Sniper II",
+            "Dragonfire Arrows III",
+            "Vampiric Arrows III"
+          ],
+          "enchantCount": 5,
+          "description": "Sách 5 phù phép hơi thở rồng & hút máu tầm xa."
+        },
+        {
+          "id": "sach_toan_nang_no_dien",
+          "name": "★ Sách Đa Phù Phép: Nỏ Lôi Khô Héo",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Quick Charge III",
+            "Piercing IV",
+            "Electrified Arrows III",
+            "Withered Arrows III",
+            "Unbreaking III"
+          ],
+          "enchantCount": 5,
+          "description": "Sách 5 phù phép xuyên thấu, gọi sét & hiệu ứng Wither."
+        },
+        {
+          "id": "sach_toan_nang_chuy_gio",
+          "name": "★ Sách Đa Phù Phép: Chùy Gió Thiên Thần",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Density V",
+            "Wind Burst III",
+            "Unbreaking III",
+            "Mending I",
+            "Soulbound I"
+          ],
+          "enchantCount": 5,
+          "description": "Sách 5 phù phép tối thượng dành riêng cho Chùy (Mace)."
+        },
+        {
+          "id": "sach_toan_nang_than_toc",
+          "name": "★ Sách Đa Phù Phép: Thần Tốc Hải Lưu",
+          "rarity": 5,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Protection IV",
+            "Feather Falling IV",
+            "Depth Strider III",
+            "Soul Speed III",
+            "Speed II"
+          ],
+          "enchantCount": 5,
+          "description": "Sách 5 phù phép tăng tốc tối đa cho Ủng giáp."
+        },
+        {
+          "id": "tag_thuy_vuong_be_boi",
+          "name": "★ Danh Hiệu [Thủy Vương Bể Bơi]",
+          "rarity": 5,
+          "type": "TAG",
+          "category": "TAG",
+          "categoryLabel": "Danh hiệu",
+          "material": "NAME_TAG",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Danh hiệu độc quyền Gacha 5★ (trùng đổi +25 Tinh Huy)."
+        },
+        {
+          "id": "tag_chua_te_vuc_tham",
+          "name": "★ Danh Hiệu [Chúa Tể Vực Thẳm]",
+          "rarity": 5,
+          "type": "TAG",
+          "category": "TAG",
+          "categoryLabel": "Danh hiệu",
+          "material": "NAME_TAG",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Danh hiệu độc quyền Gacha 5★ (trùng đổi +25 Tinh Huy)."
+        },
+        {
+          "id": "tag_dac_vu_sao_vang",
+          "name": "★ Danh Hiệu [Đặc Vụ Sao Vàng]",
+          "rarity": 5,
+          "type": "TAG",
+          "category": "TAG",
+          "categoryLabel": "Danh hiệu",
+          "material": "NAME_TAG",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Danh hiệu độc quyền Gacha 5★ (trùng đổi +25 Tinh Huy)."
+        },
+        {
+          "id": "tag_huyen_thoai_thuy_trieu",
+          "name": "★ Danh Hiệu [Huyền Thoại Thủy Triều]",
+          "rarity": 5,
+          "type": "TAG",
+          "category": "TAG",
+          "categoryLabel": "Danh hiệu",
+          "material": "NAME_TAG",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Danh hiệu độc quyền Gacha 5★ (trùng đổi +25 Tinh Huy)."
+        },
+        {
+          "id": "goi_debris_3",
+          "name": "★ Cổ Thạch Ancient Debris (x3)",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "ANCIENT_DEBRIS",
+          "amount": 3,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "3x Ancient Debris nguyên chất chế tạo Netherite."
+        },
+        {
+          "id": "khoi_netherite_thoi",
+          "name": "★ Thỏi Netherite Nguyên Chất (x2)",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "NETHERITE_INGOT",
+          "amount": 2,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "2x Netherite Ingot dùng nâng cấp trang bị tối thượng."
+        },
+        {
+          "id": "loi_nang_chuy_smp",
+          "name": "★ Lõi Nặng Heavy Core (x1)",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "HEAVY_CORE",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Nguyên liệu quý hiếm 1.21.11 dùng chế tạo Chùy (Mace)."
+        },
+        {
+          "id": "sao_nether_beacon",
+          "name": "★ Ngôi Sao Nether Star (x1)",
+          "rarity": 5,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "NETHER_STAR",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Nguyên liệu chế tạo Đèn Hiệu (Beacon) cấp cao."
+        }
+      ],
+      "star4": [
+        {
+          "id": "sach_4_khai_mo",
+          "name": "✦ Sách Đa Phù Phép: Khai Mỏ Nhanh",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Fortune II",
+            "Haste II"
+          ],
+          "enchantCount": 3,
+          "description": "Tổ hợp 3 phù phép tăng tốc & nhân quặng cho Cúp."
+        },
+        {
+          "id": "sach_4_tu_nung_hut_do",
+          "name": "✦ Sách Đa Phù Phép: Tự Nung & Hút Đồ",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Smelter I",
+            "Telekinesis I",
+            "Unbreaking II"
+          ],
+          "enchantCount": 3,
+          "description": "Tự động nung quặng & chuyển thẳng vào túi đồ."
+        },
+        {
+          "id": "sach_4_san_quai",
+          "name": "✦ Sách Đa Phù Phép: Săn Quái",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Sharpness IV",
+            "Looting II",
+            "Wisdom III"
+          ],
+          "enchantCount": 3,
+          "description": "Tổ hợp 3 phù phép tăng sát thương, loot & XP quái."
+        },
+        {
+          "id": "sach_4_cung_thu",
+          "name": "✦ Sách Đa Phù Phép: Cung Thủ",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Power IV",
+            "Flame I",
+            "Sniper I"
+          ],
+          "enchantCount": 3,
+          "description": "Tổ hợp 3 phù phép bắn xa & thiêu đốt cho Cung."
+        },
+        {
+          "id": "sach_4_bao_ho",
+          "name": "✦ Sách Đa Phù Phép: Bảo Hộ",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Unbreaking III",
+            "Elemental Protection II"
+          ],
+          "enchantCount": 3,
+          "description": "Tổ hợp 3 phù phép phòng thủ & kháng nguyên tố."
+        },
+        {
+          "id": "sach_4_lan_bien",
+          "name": "✦ Sách Đa Phù Phép: Lặn Biển",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Respiration III",
+            "Aqua Affinity I",
+            "Depth Strider II"
+          ],
+          "enchantCount": 3,
+          "description": "Bộ 3 phù phép thám hiểm biển sâu (Mũ & Ủng)."
+        },
+        {
+          "id": "sach_4_cau_ca",
+          "name": "✦ Sách Đa Phù Phép: Câu Cá",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Luck Of The Sea II",
+            "Lure II",
+            "Seasoned Angler II"
+          ],
+          "enchantCount": 3,
+          "description": "Tổ hợp 3 phù phép tối ưu cần câu & tăng XP Fishing."
+        },
+        {
+          "id": "sach_4_truong_ton",
+          "name": "✦ Sách Đa Phù Phép: Trường Tồn",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Unbreaking III",
+            "Mending I",
+            "Soulbound I"
+          ],
+          "enchantCount": 3,
+          "description": "Bộ 3 bảo vệ trang bị tối thượng (không rơi khi tử vong)."
+        },
+        {
+          "id": "sach_4_mach_quang",
+          "name": "✦ Sách Đa Phù Phép: Mạch Quặng",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Veinminer II",
+            "Lucky Miner II",
+            "Unbreaking III"
+          ],
+          "enchantCount": 3,
+          "description": "Đào cả mạch quặng nối liền kèm tăng XP khai khoáng."
+        },
+        {
+          "id": "sach_4_dao_ham",
+          "name": "✦ Sách Đa Phù Phép: Đào Hầm",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Tunnel II",
+            "Efficiency IV",
+            "Haste II"
+          ],
+          "enchantCount": 3,
+          "description": "Mở rộng vùng đào 2×2 kèm tăng tốc Haste II."
+        },
+        {
+          "id": "sach_4_no_mo",
+          "name": "✦ Sách Đa Phù Phép: Nổ Mỏ",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Blast Mining II",
+            "Telekinesis I",
+            "Unbreaking III"
+          ],
+          "enchantCount": 3,
+          "description": "Phá đá bằng vụ nổ kiểm soát kèm tự hút đồ."
+        },
+        {
+          "id": "sach_4_mem_mai",
+          "name": "✦ Sách Đa Phù Phép: Mềm Mại Kính",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Silk Touch I",
+            "Glass Breaker I",
+            "Telekinesis I"
+          ],
+          "enchantCount": 3,
+          "description": "Thu nguyên trạng khối, đập kính nhanh & hút vào túi."
+        },
+        {
+          "id": "sach_4_long_quai",
+          "name": "✦ Sách Đa Phù Phép: Thu Lồng Quái",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Silk Spawner I",
+            "Efficiency III",
+            "Unbreaking III"
+          ],
+          "enchantCount": 3,
+          "description": "Tỉ lệ thu lồng triệu hồi quái kèm độ bền cao."
+        },
+        {
+          "id": "sach_4_don_cay",
+          "name": "✦ Sách Đa Phù Phép: Đốn Cây Nhanh",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Treefeller I",
+            "Telekinesis I",
+            "Efficiency III"
+          ],
+          "enchantCount": 3,
+          "description": "Hạ cả cây một nhát chặt & gom gỗ thẳng vào túi."
+        },
+        {
+          "id": "sach_4_ruong_nguyen",
+          "name": "✦ Sách Đa Phù Phép: Rương Nguyên",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Silk Chest I",
+            "Unbreaking III",
+            "Efficiency III"
+          ],
+          "enchantCount": 3,
+          "description": "Đập rương giữ nguyên đồ bên trong cho Rìu."
+        },
+        {
+          "id": "sach_4_nong_nghiep",
+          "name": "✦ Sách Đa Phù Phép: Nông Nghiệp",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Replanter I",
+            "Fortune III",
+            "Unbreaking III"
+          ],
+          "enchantCount": 3,
+          "description": "Tự gieo lại hạt giống, tăng sản lượng & độ bền Cuốc."
+        },
+        {
+          "id": "sach_4_hut_mau",
+          "name": "✦ Sách Đa Phù Phép: Huyết Kiếm",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Vampire II",
+            "Nimble I",
+            "Sweeping Edge II"
+          ],
+          "enchantCount": 3,
+          "description": "Hút máu khi đánh, tự gom loot & chém quét rộng."
+        },
+        {
+          "id": "sach_4_sam_set",
+          "name": "✦ Sách Đa Phù Phép: Lôi Kích",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Thunder III",
+            "Double Strike I",
+            "Rage I"
+          ],
+          "enchantCount": 3,
+          "description": "Triệu hồi tia sét, chém đôi & tăng sức mạnh giao chiến."
+        },
+        {
+          "id": "sach_4_doc_to",
+          "name": "✦ Sách Đa Phù Phép: Độc Khô Héo",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Venom II",
+            "Wither I",
+            "Blindness I"
+          ],
+          "enchantCount": 3,
+          "description": "Gây trúng độc, khô héo & mù lòa lên mục tiêu."
+        },
+        {
+          "id": "sach_4_bang_gia",
+          "name": "✦ Sách Đa Phù Phép: Hàn Băng",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Ice Aspect II",
+            "Paralyze III",
+            "Confusion I"
+          ],
+          "enchantCount": 3,
+          "description": "Đóng băng, làm mệt mỏi & chóng mặt kẻ địch."
+        },
+        {
+          "id": "sach_4_diet_xac_song",
+          "name": "✦ Sách Đa Phù Phép: Diệt Xác Sống",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Smite IV",
+            "Cure II",
+            "Wisdom III"
+          ],
+          "enchantCount": 3,
+          "description": "Khắc chế quái Undead, thanh tẩy & tăng XP rơi ra."
+        },
+        {
+          "id": "sach_4_nether_san",
+          "name": "✦ Sách Đa Phù Phép: Săn Quái Nether",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Bane Of Netherspawn IV",
+            "Looting II",
+            "Unbreaking III"
+          ],
+          "enchantCount": 3,
+          "description": "Tăng sát thương lên quái Nether & rớt thêm chiến lợi phẩm."
+        },
+        {
+          "id": "sach_4_bao_ve_lang",
+          "name": "✦ Sách Đa Phù Phép: Hộ Vệ Làng",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Village Defender IV",
+            "Looting II",
+            "Vampire I"
+          ],
+          "enchantCount": 3,
+          "description": "Chuyên trị Illager trong các đợt Raid kèm hút máu nhẹ."
+        },
+        {
+          "id": "sach_4_dinh_ba",
+          "name": "✦ Sách Đa Phù Phép: Đinh Ba Hải Lưu",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Impaling IV",
+            "Loyalty III",
+            "Channeling I",
+            "Infernus II"
+          ],
+          "enchantCount": 4,
+          "description": "Bộ 4 phù phép ném đinh ba thiêu đốt thủy quái."
+        },
+        {
+          "id": "sach_4_no_ten",
+          "name": "✦ Sách Đa Phù Phép: Nỏ Xuyên Phá",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Quick Charge II",
+            "Piercing III",
+            "Explosive Arrows II"
+          ],
+          "enchantCount": 3,
+          "description": "Nạp nhanh, xuyên mục tiêu & bắn tên bộc phá."
+        },
+        {
+          "id": "sach_4_cung_doc",
+          "name": "✦ Sách Đa Phù Phép: Cung Độc Ảnh",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Poisoned Arrows II",
+            "Darkness Arrows II",
+            "Hover I"
+          ],
+          "enchantCount": 3,
+          "description": "Mũi tên gây độc, bóng tối & lơ lửng khó chịu."
+        },
+        {
+          "id": "sach_4_giap_hoi_phuc",
+          "name": "✦ Sách Đa Phù Phép: Giáp Sinh Lực",
+          "rarity": 4,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Regrowth III",
+            "Dragon Heart III",
+            "Hardened I"
+          ],
+          "enchantCount": 3,
+          "description": "Tăng máu tối đa, hồi máu thụ động & cứng cáp khi bị đánh."
+        },
+        {
+          "id": "sach_do_kho_bau_2",
+          "name": "✦ Sách Mỏ: Dò Kho Báu II",
+          "rarity": 4,
+          "type": "COMMAND",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Tăng +30% tương đối tỉ lệ xuất hiện Rương Mỏ."
+        },
+        {
+          "id": "sach_mat_dia_chat_2",
+          "name": "✦ Sách Mỏ: Mắt Địa Chất II",
+          "rarity": 4,
+          "type": "COMMAND",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Dịch +20% trọng số sang Rương Hiếm & Sử Thi."
+        },
+        {
+          "id": "sach_rung_chan_mo_1",
+          "name": "✦ Sách Mỏ: Rung Chấn Mỏ I",
+          "rarity": 4,
+          "type": "COMMAND",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Hiệu ứng cảnh báo & +15% XP Mining khi mở rương."
+        },
+        {
+          "id": "cup_kim_cuong_da_nang",
+          "name": "✦ Cúp Kim Cương Đa Năng",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Fortune II",
+            "Unbreaking III",
+            "Telekinesis I"
+          ],
+          "enchantCount": 4,
+          "description": "Cúp Kim Cương 4 phù phép sẵn sàng xuống mỏ."
+        },
+        {
+          "id": "cuoc_nong_dan_kim_cuong",
+          "name": "✦ Cuốc Nông Dân Kim Cương",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_HOE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Fortune III",
+            "Unbreaking III",
+            "Replanter I"
+          ],
+          "enchantCount": 4,
+          "description": "Tự động gieo lại hạt giống khi thu hoạch kèm Fortune III."
+        },
+        {
+          "id": "xeng_dao_ham_kim_cuong",
+          "name": "✦ Xẻng Đào Hầm Kim Cương",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_SHOVEL",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Unbreaking III",
+            "Tunnel II",
+            "Telekinesis I"
+          ],
+          "enchantCount": 4,
+          "description": "Đào đất/cát vùng rộng 2×2 & hút thẳng vào túi."
+        },
+        {
+          "id": "cup_kc_veinminer",
+          "name": "✦ Cúp Kim Cương Mạch Quặng",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Unbreaking III",
+            "Veinminer II",
+            "Lucky Miner II"
+          ],
+          "enchantCount": 4,
+          "description": "Cúp Kim Cương đào mạch quặng kèm tăng XP."
+        },
+        {
+          "id": "cup_kc_smelter",
+          "name": "✦ Cúp Kim Cương Lò Nung",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Fortune II",
+            "Smelter I",
+            "Telekinesis I"
+          ],
+          "enchantCount": 4,
+          "description": "Tự nung quặng đào được & chuyển thẳng vào túi đồ."
+        },
+        {
+          "id": "cup_kc_silk_kinh",
+          "name": "✦ Cúp Kim Cương Cắt Kính",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Silk Touch I",
+            "Unbreaking III",
+            "Glass Breaker I"
+          ],
+          "enchantCount": 4,
+          "description": "Lấy nguyên khối & đập kính tức thì khi xây dựng."
+        },
+        {
+          "id": "cup_kc_duong_ham",
+          "name": "✦ Cúp Kim Cương Đường Hầm",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Unbreaking III",
+            "Tunnel II",
+            "Haste II"
+          ],
+          "enchantCount": 4,
+          "description": "Đào đường hầm 2×2 nhanh với Haste II."
+        },
+        {
+          "id": "cup_kc_no_min",
+          "name": "✦ Cúp Kim Cương Phá Đá",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Unbreaking III",
+            "Blast Mining I",
+            "Telekinesis I"
+          ],
+          "enchantCount": 4,
+          "description": "Đào phá diện rộng bằng Blast Mining kèm tự hút đồ."
+        },
+        {
+          "id": "riu_kc_don_go",
+          "name": "✦ Rìu Kim Cương Tiều Phu",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_AXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Unbreaking III",
+            "Treefeller I",
+            "Telekinesis I"
+          ],
+          "enchantCount": 4,
+          "description": "Chặt trọn thân cây & thu gỗ thẳng vào túi đồ."
+        },
+        {
+          "id": "riu_kc_ruong_nguyen",
+          "name": "✦ Rìu Kim Cương Bảo Quản",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_AXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Unbreaking III",
+            "Silk Chest I",
+            "Haste I"
+          ],
+          "enchantCount": 4,
+          "description": "Đập rương giữ nguyên toàn bộ đồ khi dọn nhà."
+        },
+        {
+          "id": "xeng_kc_mem_mai",
+          "name": "✦ Xẻng Kim Cương Mềm Mại",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "DIAMOND_SHOVEL",
+          "amount": 1,
+          "enchants": [
+            "Efficiency IV",
+            "Silk Touch I",
+            "Unbreaking III",
+            "Telekinesis I"
+          ],
+          "enchantCount": 4,
+          "description": "Xúc cát/cỏ nguyên trạng kèm tự chuyển vào túi."
+        },
+        {
+          "id": "can_cau_bac_thay",
+          "name": "✦ Cần Câu Bậc Thầy",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "FISHING_ROD",
+          "amount": 1,
+          "enchants": [
+            "Luck Of The Sea II",
+            "Lure II",
+            "Double Catch II",
+            "Seasoned Angler II"
+          ],
+          "enchantCount": 4,
+          "description": "Tăng gấp đôi sản lượng câu & thêm XP Fishing."
+        },
+        {
+          "id": "can_cau_sinh_ton",
+          "name": "✦ Cần Câu Sinh Tồn",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "FISHING_ROD",
+          "amount": 1,
+          "enchants": [
+            "Lure II",
+            "Auto Reel I",
+            "Survivalist I",
+            "River Master III"
+          ],
+          "enchantCount": 4,
+          "description": "Tự giật cần, tự nướng cá chín & ném xa hơn."
+        },
+        {
+          "id": "keo_cat_len_pro",
+          "name": "✦ Kéo Cắt Len Chuyên Dụng",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "SHEARS",
+          "amount": 1,
+          "enchants": [
+            "Efficiency V",
+            "Unbreaking III",
+            "Mending I"
+          ],
+          "enchantCount": 3,
+          "description": "Kéo cắt nhanh bền bỉ có tự phục hồi Mending."
+        },
+        {
+          "id": "kiem_kim_cuong_san_quai",
+          "name": "✦ Kiếm Kim Cương Săn Quái",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "DIAMOND_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Sharpness IV",
+            "Looting II",
+            "Unbreaking III",
+            "Nimble I"
+          ],
+          "enchantCount": 4,
+          "description": "Kiếm Kim Cương 4 phù phép tự chuyển chiến lợi phẩm vào túi."
+        },
+        {
+          "id": "no_lien_thanh_smp",
+          "name": "✦ Nỏ Liên Thanh Interpool",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "CROSSBOW",
+          "amount": 1,
+          "enchants": [
+            "Quick Charge III",
+            "Piercing IV",
+            "Unbreaking III",
+            "Sniper I"
+          ],
+          "enchantCount": 4,
+          "description": "Nỏ nạp nhanh xuyên giáp bắn tầm xa."
+        },
+        {
+          "id": "kiem_kc_hut_mau",
+          "name": "✦ Kiếm Kim Cương Huyết Ảnh",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "DIAMOND_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Sharpness III",
+            "Unbreaking III",
+            "Vampire II",
+            "Wisdom II"
+          ],
+          "enchantCount": 4,
+          "description": "Hút máu bền bỉ kèm tăng XP rơi từ quái."
+        },
+        {
+          "id": "kiem_kc_lua_set",
+          "name": "✦ Kiếm Kim Cương Lôi Hỏa",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "DIAMOND_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Sharpness III",
+            "Fire Aspect II",
+            "Thunder III",
+            "Unbreaking III"
+          ],
+          "enchantCount": 4,
+          "description": "Thiêu đốt kẻ địch kèm tia sét Thunder III."
+        },
+        {
+          "id": "kiem_kc_bang_suong",
+          "name": "✦ Kiếm Kim Cương Băng Sương",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "DIAMOND_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Sharpness III",
+            "Sweeping Edge II",
+            "Ice Aspect II",
+            "Unbreaking III"
+          ],
+          "enchantCount": 4,
+          "description": "Đóng băng mục tiêu & chém lan diện rộng."
+        },
+        {
+          "id": "kiem_kc_diet_undead",
+          "name": "✦ Kiếm Kim Cương Thanh Tẩy",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "DIAMOND_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Smite IV",
+            "Looting II",
+            "Cure II",
+            "Unbreaking III"
+          ],
+          "enchantCount": 4,
+          "description": "Khắc chế mạnh quái Undead kèm tỉ lệ giải trừ."
+        },
+        {
+          "id": "kiem_kc_trung_thu",
+          "name": "✦ Kiếm Kim Cương Trùng Thủ",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "DIAMOND_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Sharpness III",
+            "Venom II",
+            "Exhaust II",
+            "Decapitator I"
+          ],
+          "enchantCount": 4,
+          "description": "Gây độc, rút kiệt đói & rớt đầu quái khi hạ gục."
+        },
+        {
+          "id": "riu_kc_chien_binh",
+          "name": "✦ Rìu Kim Cương Chiến Binh",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "DIAMOND_AXE",
+          "amount": 1,
+          "enchants": [
+            "Sharpness IV",
+            "Unbreaking III",
+            "Cutter II",
+            "Temper III"
+          ],
+          "enchantCount": 4,
+          "description": "Rìu chiến phá giáp kèm tăng sát thương khi thấp máu."
+        },
+        {
+          "id": "cung_vo_han_smp",
+          "name": "✦ Cung Vô Hạn Hỏa Long",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "BOW",
+          "amount": 1,
+          "enchants": [
+            "Power IV",
+            "Flame I",
+            "Infinity I",
+            "Sniper I"
+          ],
+          "enchantCount": 4,
+          "description": "Cung không tốn tên kèm tên lửa & Sniper."
+        },
+        {
+          "id": "cung_hut_mau_smp",
+          "name": "✦ Cung Huyết Nguyệt",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "BOW",
+          "amount": 1,
+          "enchants": [
+            "Power III",
+            "Unbreaking III",
+            "Vampiric Arrows II",
+            "Lingering II"
+          ],
+          "enchantCount": 4,
+          "description": "Bắn hồi máu & tạo đám mây hiệu ứng kéo dài."
+        },
+        {
+          "id": "no_da_ban_smp",
+          "name": "✦ Nỏ Đa Bắn Pháo Sáng",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "CROSSBOW",
+          "amount": 1,
+          "enchants": [
+            "Quick Charge II",
+            "Multishot I",
+            "Poisoned Arrows II",
+            "Unbreaking III"
+          ],
+          "enchantCount": 4,
+          "description": "Bắn 3 tên độc tỏa hình quạt cực nhanh."
+        },
+        {
+          "id": "dinh_ba_tuan_tra",
+          "name": "✦ Đinh Ba Tuần Tra Biển",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "TRIDENT",
+          "amount": 1,
+          "enchants": [
+            "Impaling IV",
+            "Loyalty III",
+            "Unbreaking III",
+            "Infernus I"
+          ],
+          "enchantCount": 4,
+          "description": "Đinh ba ném tự quay về kèm sát thương thủy quái."
+        },
+        {
+          "id": "giap_kim_cuong_chien_dau",
+          "name": "✦ Giáp Kim Cương Chiến Đấu",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "DIAMOND_CHESTPLATE",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Unbreaking III",
+            "Regrowth II",
+            "Hardened I"
+          ],
+          "enchantCount": 4,
+          "description": "Giáp ngực tự hồi máu nhẹ & nhận Kháng Sát Thương khi bị đánh."
+        },
+        {
+          "id": "ung_kim_cuong_nhe_buoc",
+          "name": "✦ Ủng Kim Cương Nhẹ Bước",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "DIAMOND_BOOTS",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Feather Falling III",
+            "Unbreaking III",
+            "Speed I"
+          ],
+          "enchantCount": 4,
+          "description": "Ủng chạy nhanh, giảm sát thương rơi & bảo vệ toàn diện."
+        },
+        {
+          "id": "mu_kc_nhin_dem",
+          "name": "✦ Mũ Kim Cương Trinh Sát",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "DIAMOND_HELMET",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Respiration II",
+            "Unbreaking III",
+            "Night Vision I"
+          ],
+          "enchantCount": 4,
+          "description": "Mũ nhìn trong đêm kèm bảo vệ & thở dưới nước."
+        },
+        {
+          "id": "mu_mai_rua_lan_bien",
+          "name": "✦ Mũ Mai Rùa Hải Tặc",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "TURTLE_HELMET",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Respiration III",
+            "Aqua Affinity I",
+            "Water Breathing I"
+          ],
+          "enchantCount": 4,
+          "description": "Mũ mai rùa lặn sâu vĩnh viễn & đào nhanh dưới nước."
+        },
+        {
+          "id": "mu_kc_no_du",
+          "name": "✦ Mũ Kim Cương Thám Hiểm",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "DIAMOND_HELMET",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Unbreaking III",
+            "Saturation I",
+            "Elemental Protection II"
+          ],
+          "enchantCount": 4,
+          "description": "Tự hồi phục thanh thức ăn khi đi thám hiểm xa."
+        },
+        {
+          "id": "giap_kc_khien_lua",
+          "name": "✦ Giáp Kim Cương Khiên Lửa",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "DIAMOND_CHESTPLATE",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Unbreaking III",
+            "Fire Shield II",
+            "Elemental Protection II"
+          ],
+          "enchantCount": 4,
+          "description": "Thiêu đốt kẻ tấn công & kháng sát thương nguyên tố."
+        },
+        {
+          "id": "giap_kc_khien_bang",
+          "name": "✦ Giáp Kim Cương Khiên Băng",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "DIAMOND_CHESTPLATE",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Unbreaking III",
+            "Ice Shield II",
+            "Cold Steel II"
+          ],
+          "enchantCount": 4,
+          "description": "Làm chậm & mệt mỏi kẻ tấn công khi cận chiến."
+        },
+        {
+          "id": "quan_kc_len_lut",
+          "name": "✦ Quần Kim Cương Bóng Đêm",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "DIAMOND_LEGGINGS",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Swift Sneak II",
+            "Unbreaking III",
+            "Stopping Force II"
+          ],
+          "enchantCount": 4,
+          "description": "Đi lén nhanh kèm giảm đẩy lùi khi giao chiến."
+        },
+        {
+          "id": "ung_kc_luot_song",
+          "name": "✦ Ủng Kim Cương Lướt Sóng",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "DIAMOND_BOOTS",
+          "amount": 1,
+          "enchants": [
+            "Protection III",
+            "Depth Strider III",
+            "Unbreaking III",
+            "Jumping I"
+          ],
+          "enchantCount": 4,
+          "description": "Bơi nhanh dưới nước & bật nhảy cao linh hoạt."
+        },
+        {
+          "id": "khien_dac_vu_smp",
+          "name": "✦ Khiên Đặc Vụ Bất Khuất",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "SHIELD",
+          "amount": 1,
+          "enchants": [
+            "Unbreaking III",
+            "Mending I",
+            "Restore II"
+          ],
+          "enchantCount": 3,
+          "description": "Khiên cứu vỡ 1 lần kèm độ bền tối đa & Mending."
+        },
+        {
+          "id": "goi_xp_mining_500",
+          "name": "✦ Gói XP Mining (+500)",
+          "rarity": 4,
+          "type": "COMMAND",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "EXPERIENCE_BOTTLE",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Cộng trực tiếp +500 XP AuraSkills Mining."
+        },
+        {
+          "id": "goi_kim_cuong_6",
+          "name": "✦ Kim Cương Tinh Tuyển (x6)",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "DIAMOND",
+          "amount": 6,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "6x Kim cương nguyên chất."
+        },
+        {
+          "id": "goi_nautilus_3",
+          "name": "✦ Vỏ Nautilus (x3)",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "NAUTILUS_SHELL",
+          "amount": 3,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "3x Vỏ Nautilus chế tạo Conduit."
+        },
+        {
+          "id": "goi_xp_fishing_500",
+          "name": "✦ Gói XP Fishing (+500)",
+          "rarity": 4,
+          "type": "COMMAND",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "EXPERIENCE_BOTTLE",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Cộng trực tiếp +500 XP AuraSkills Fishing."
+        },
+        {
+          "id": "goi_xp_hunting_500",
+          "name": "✦ Gói XP Hunting (+500)",
+          "rarity": 4,
+          "type": "COMMAND",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "EXPERIENCE_BOTTLE",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Cộng trực tiếp +500 XP AuraSkills Hunting."
+        },
+        {
+          "id": "goi_xp_farming_500",
+          "name": "✦ Gói XP Farming (+500)",
+          "rarity": 4,
+          "type": "COMMAND",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "EXPERIENCE_BOTTLE",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Cộng trực tiếp +500 XP AuraSkills Farming."
+        },
+        {
+          "id": "goi_xp_foraging_500",
+          "name": "✦ Gói XP Foraging (+500)",
+          "rarity": 4,
+          "type": "COMMAND",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "EXPERIENCE_BOTTLE",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Cộng trực tiếp +500 XP AuraSkills Foraging."
+        },
+        {
+          "id": "goi_shulker_2",
+          "name": "✦ Vỏ Shulker (x2)",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "SHULKER_SHELL",
+          "amount": 2,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "2x Shulker Shell chế tạo Hộp Shulker di động."
+        },
+        {
+          "id": "goi_tao_vang_4",
+          "name": "✦ Táo Vàng (x4)",
+          "rarity": 4,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "GOLDEN_APPLE",
+          "amount": 4,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "4x Golden Apple hỗ trợ săn Boss & thám hiểm."
+        }
+      ],
+      "star3": [
+        {
+          "id": "sach_3_ben_hieu",
+          "name": "• Sách Phù Phép: Bền Hiệu",
+          "rarity": 3,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Efficiency II",
+            "Unbreaking II"
+          ],
+          "enchantCount": 2,
+          "description": "Sách 2 phù phép cơ bản cho công cụ."
+        },
+        {
+          "id": "sach_3_chien_binh",
+          "name": "• Sách Phù Phép: Chiến Binh",
+          "rarity": 3,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Sharpness II",
+            "Knockback I"
+          ],
+          "enchantCount": 2,
+          "description": "Sách 2 phù phép cơ bản cho kiếm."
+        },
+        {
+          "id": "sach_3_ho_giap",
+          "name": "• Sách Phù Phép: Hộ Giáp",
+          "rarity": 3,
+          "type": "ENCHANT_BOOK",
+          "category": "BOOK",
+          "categoryLabel": "Sách phù phép",
+          "material": "ENCHANTED_BOOK",
+          "amount": 1,
+          "enchants": [
+            "Protection II",
+            "Unbreaking I"
+          ],
+          "enchantCount": 2,
+          "description": "Sách 2 phù phép cơ bản cho giáp."
+        },
+        {
+          "id": "cup_sat_phu_phep",
+          "name": "• Cúp Sắt Phù Phép",
+          "rarity": 3,
+          "type": "ITEM",
+          "category": "TOOL",
+          "categoryLabel": "Công cụ",
+          "material": "IRON_PICKAXE",
+          "amount": 1,
+          "enchants": [
+            "Efficiency III",
+            "Unbreaking II"
+          ],
+          "enchantCount": 2,
+          "description": "Cúp sắt khởi đầu kèm Efficiency III & Unbreaking II."
+        },
+        {
+          "id": "kiem_sat_phu_phep",
+          "name": "• Kiếm Sắt Phù Phép",
+          "rarity": 3,
+          "type": "ITEM",
+          "category": "WEAPON",
+          "categoryLabel": "Vũ khí",
+          "material": "IRON_SWORD",
+          "amount": 1,
+          "enchants": [
+            "Sharpness II",
+            "Unbreaking II"
+          ],
+          "enchantCount": 2,
+          "description": "Kiếm sắt khởi đầu kèm Sharpness II & Unbreaking II."
+        },
+        {
+          "id": "mu_sat_phu_phep",
+          "name": "• Mũ Sắt Phù Phép",
+          "rarity": 3,
+          "type": "ITEM",
+          "category": "ARMOR",
+          "categoryLabel": "Giáp",
+          "material": "IRON_HELMET",
+          "amount": 1,
+          "enchants": [
+            "Protection II",
+            "Respiration I"
+          ],
+          "enchantCount": 2,
+          "description": "Mũ sắt lặn nước kèm Protection II & Respiration I."
+        },
+        {
+          "id": "sat_12",
+          "name": "• Thỏi Sắt (x12)",
+          "rarity": 3,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "IRON_INGOT",
+          "amount": 12,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "12x Iron Ingot."
+        },
+        {
+          "id": "exp_12",
+          "name": "• Chai EXP (x12)",
+          "rarity": 3,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "EXPERIENCE_BOTTLE",
+          "amount": 12,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "12x Experience Bottle."
+        },
+        {
+          "id": "vang_8",
+          "name": "• Thỏi Vàng (x8)",
+          "rarity": 3,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "GOLD_INGOT",
+          "amount": 8,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "8x Gold Ingot."
+        },
+        {
+          "id": "ca_hoi_16",
+          "name": "• Cá Hồi Nướng (x16)",
+          "rarity": 3,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "COOKED_SALMON",
+          "amount": 16,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "16x Cooked Salmon."
+        },
+        {
+          "id": "goi_xp_chung_150",
+          "name": "• Gói XP Mining (+150)",
+          "rarity": 3,
+          "type": "COMMAND",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "AMETHYST_SHARD",
+          "amount": 1,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "Cộng trực tiếp +150 XP Mining."
+        },
+        {
+          "id": "goi_ngoc_luc_bao_8",
+          "name": "• Ngọc Lục Bảo (x8)",
+          "rarity": 3,
+          "type": "ITEM",
+          "category": "RESOURCE",
+          "categoryLabel": "Tài nguyên",
+          "material": "EMERALD",
+          "amount": 8,
+          "enchants": [],
+          "enchantCount": 0,
+          "description": "8x Emerald giao dịch dân làng."
+        }
+      ]
+    },
+    "banners": [
+      {
+        "id": "interpool_daily",
+        "name": "Cầu Nguyện Liên Bể Hằng Ngày",
+        "type": "UNIFIED",
+        "subtitle": "1 Banner hợp nhất · Pool làm mới ngẫu nhiên lúc 00:00 mỗi ngày",
+        "rotationLabel": "Banner Hợp Nhất (Làm Mới 00:00 Hằng Ngày)",
+        "active": true,
+        "costPC": 1500,
+        "catalogCounts": {
+          "star5": 50,
+          "star4": 75,
+          "star3": 12,
+          "total": 137
+        },
+        "featured5": [
+          "★ Cúp Kho Báu Vực Thẳm",
+          "★ Cúp Mạch Quặng Địa Chấn",
+          "★ Rìu Thần Rừng Terralith"
+        ],
+        "featured4": [
+          "✦ Sách Đa Phù Phép: Khai Mỏ Nhanh",
+          "✦ Sách Đa Phù Phép: Tự Nung & Hút Đồ",
+          "✦ Sách Đa Phù Phép: Săn Quái"
+        ],
+        "pool5": [
+          "★ Cúp Kho Báu Vực Thẳm",
+          "★ Cúp Mạch Quặng Địa Chấn",
+          "★ Rìu Thần Rừng Terralith",
+          "★ Cần Câu Leviathan",
+          "★ Cúp Đường Hầm Vực Thẳm",
+          "★ Cúp Mềm Mại Tinh Thể",
+          "★ Cúp Luyện Kim Nóng Chảy",
+          "★ Xẻng Địa Chấn Siêu Tốc",
+          "★ Cuốc Thiên Nhiên Vĩnh Cửu",
+          "★ Cần Câu Hoàng Gia Tự Động",
+          "★ Kiếm Thủy Triều Vực Thẳm",
+          "★ Đinh Ba Đô Đốc Hải Lưu",
+          "★ Chùy Lôi Đình Vực Sâu",
+          "★ Cung Hải Âu Sát Thủ",
+          "★ Kiếm Sấm Sét Thiên Lôi",
+          "★ Kiếm Băng Giá Cực Bắc",
+          "★ Rìu Chiến Tướng Vực Sâu",
+          "★ Chùy Xuyên Giáp Titan",
+          "★ Đinh Ba Sóng Cuốn Đại Dương",
+          "★ Nỏ Lôi Điện Đa Bắn",
+          "★ Mũ Lặn Sâu Leviathan",
+          "★ Giáp Ngực Long Vương",
+          "★ Quần Vững Chãi Vực Thẳm",
+          "★ Ủng Sóng Thần Hải Lưu",
+          "★ Đôi Cánh Đại Bàng Thủy Triều",
+          "★ Mũ No Đủ Chiến Địa",
+          "★ Giáp Ngực Lửa Thiêng Phản Đòn",
+          "★ Giáp Ngực Băng Ảnh Hộ Thân",
+          "★ Ủng Dung Nham Nhảy Cao",
+          "★ Ủng Băng Sương Nhẹ Bước",
+          "★ Sách Đa Phù Phép: Thợ Mỏ Tối Thượng",
+          "★ Sách Đa Phù Phép: Kiếm Sĩ Vực Sâu",
+          "★ Sách Đa Phù Phép: Giáp Thần Hộ Mệnh",
+          "★ Sách Đa Phù Phép: Ngư Phủ Huyền Thoại",
+          "★ Sách Mỏ: Dò Kho Báu III",
+          "★ Sách Mỏ: Mắt Địa Chất III",
+          "★ Sách Đa Phù Phép: Đường Hầm Tối Thượng",
+          "★ Sách Đa Phù Phép: Sát Thủ Sấm Sét",
+          "★ Sách Đa Phù Phép: Cung Rồng Hút Máu",
+          "★ Sách Đa Phù Phép: Nỏ Lôi Khô Héo",
+          "★ Sách Đa Phù Phép: Chùy Gió Thiên Thần",
+          "★ Sách Đa Phù Phép: Thần Tốc Hải Lưu",
+          "★ Danh Hiệu [Thủy Vương Bể Bơi]",
+          "★ Danh Hiệu [Chúa Tể Vực Thẳm]",
+          "★ Danh Hiệu [Đặc Vụ Sao Vàng]",
+          "★ Danh Hiệu [Huyền Thoại Thủy Triều]",
+          "★ Cổ Thạch Ancient Debris (x3)",
+          "★ Thỏi Netherite Nguyên Chất (x2)",
+          "★ Lõi Nặng Heavy Core (x1)",
+          "★ Ngôi Sao Nether Star (x1)"
+        ]
+      }
+    ],
+    "shopOffers": [
+      {
+        "id": "sd_ticket_wish",
+        "name": "1x Vé Thủy Triều (/wish)",
+        "currency": "Bụi Clo",
+        "currencyId": "stardust",
+        "cost": 70,
+        "weeklyLimit": 8
+      },
+      {
+        "id": "sd_exp_16",
+        "name": "16x Chai EXP HQ",
+        "currency": "Bụi Clo",
+        "currencyId": "stardust",
+        "cost": 45,
+        "weeklyLimit": 10
+      },
+      {
+        "id": "sg_ticket_wish",
+        "name": "1x Vé Thủy Triều (/wish)",
+        "currency": "Tinh Huy",
+        "currencyId": "starglitter",
+        "cost": 5,
+        "weeklyLimit": 0
+      },
+      {
+        "id": "sg_book_finder_2",
+        "name": "Sách Mỏ: Dò Kho Báu II",
+        "currency": "Tinh Huy",
+        "currencyId": "starglitter",
+        "cost": 18,
+        "weeklyLimit": 1
+      },
+      {
+        "id": "sg_book_geologist_2",
+        "name": "Sách Mỏ: Mắt Địa Chất II",
+        "currency": "Tinh Huy",
+        "currencyId": "starglitter",
+        "cost": 20,
+        "weeklyLimit": 1
+      },
+      {
+        "id": "sg_book_resonance_1",
+        "name": "Sách Mỏ: Rung Chấn Mỏ I",
+        "currency": "Tinh Huy",
+        "currencyId": "starglitter",
+        "cost": 15,
+        "weeklyLimit": 1
+      }
+    ]
+  },
+  "ah": {
+    "command": "/ah (alias: /cho, /pa)",
+    "storage": "SQLITE",
+    "priceMin": 10,
+    "priceMax": 10000000,
+    "feeRatePercent": 2.0,
+    "feeMinPC": 25.0,
+    "taxPercent": 6.0,
+    "expireHours": 48,
+    "collectExpireDays": 7,
+    "slots": [
+      {
+        "rank": "Thành viên",
+        "permission": "pa.limit.5",
+        "limit": 5
+      },
+      {
+        "rank": "Cựu binh",
+        "permission": "pa.limit.10",
+        "limit": 10
+      },
+      {
+        "rank": "VIP",
+        "permission": "pa.limit.20",
+        "limit": 20
+      }
+    ],
+    "quickActions": [
+      {
+        "action": "Duyệt sàn",
+        "cmd": "/ah"
+      },
+      {
+        "action": "Đăng bán (Sell)",
+        "cmd": "/ah sell <giá>"
+      },
+      {
+        "action": "Gỡ bán (Unsell)",
+        "cmd": "/ah cancel | /ah managing"
+      },
+      {
+        "action": "Thu hồi đồ",
+        "cmd": "/ah collect"
+      }
+    ]
+  },
+  "fishing": {
+    "plugin": "EvenMoreFish v2.x",
+    "mode": "100% Original (Giữ nguyên toàn bộ danh sách & độ hiếm cá mặc định)",
+    "database": "SQLITE",
+    "xpMap": [
+      {
+        "rarityId": "common",
+        "rarityName": "Phổ thông (Common)",
+        "fishingXp": 18
+      },
+      {
+        "rarityId": "uncommon",
+        "rarityName": "Không phổ biến (Uncommon)",
+        "fishingXp": 28
+      },
+      {
+        "rarityId": "rare",
+        "rarityName": "Hiếm (Rare)",
+        "fishingXp": 45
+      },
+      {
+        "rarityId": "epic",
+        "rarityName": "Sử thi (Epic)",
+        "fishingXp": 85
+      },
+      {
+        "rarityId": "legendary",
+        "rarityName": "Huyền thoại (Legendary)",
+        "fishingXp": 160
+      }
+    ],
+    "competition": {
+      "durationMinutes": 15,
+      "minimumPlayers": 2,
+      "rotatingTypes": [
+        "LARGEST_FISH",
+        "MOST_FISH"
+      ],
+      "times": [
+        "00:00",
+        "02:00",
+        "04:00",
+        "06:00",
+        "08:00",
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00",
+        "18:00",
+        "20:00",
+        "22:00"
+      ],
+      "rewards": [
+        {
+          "rank": "Hạng #1",
+          "rewards": [
+            "1.200 PC",
+            "+300 XP Fishing",
+            "8x Experience Bottle",
+            "1x Nautilus Shell"
+          ]
+        },
+        {
+          "rank": "Hạng #2",
+          "rewards": [
+            "750 PC",
+            "+200 XP Fishing",
+            "5x Experience Bottle"
+          ]
+        },
+        {
+          "rank": "Hạng #3",
+          "rewards": [
+            "450 PC",
+            "+120 XP Fishing",
+            "3x Experience Bottle"
+          ]
+        },
+        {
+          "rank": "Tham gia",
+          "rewards": [
+            "100 PC",
+            "+60 XP Fishing"
+          ]
+        }
+      ]
+    }
+  },
+  "shop": {
+    "command": "/shop (bán nhanh: /sell)",
+    "sections": [
+      {
+        "id": "khoang-san",
+        "name": "Khoáng Sản & Quặng",
+        "note": "Vật liệu thô & thỏi kim loại (Sell ≤ 70% Buy) · Mẹo: Đồ hiếm nên đem lên /ah để bán giá cao!"
+      },
+      {
+        "id": "nong-san",
+        "name": "Nông Sản & Hạt Giống",
+        "note": "Mua bán nông sản cơ bản · Mẹo: Cày Skill Farming để x2 thu hoạch!"
+      },
+      {
+        "id": "go",
+        "name": "Gỗ & Lâm Sản",
+        "note": "Các loại gỗ tiêu chuẩn 1.21.11 · Nguồn cung: Skill Foraging"
+      },
+      {
+        "id": "vat-lieu-co-ban",
+        "name": "Vật Liệu & Dụng Cụ",
+        "note": "Đuốc, kính, đèn biển & công cụ cơ bản"
+      },
+      {
+        "id": "danh-hieu",
+        "name": "Danh Hiệu Interpool (/tags)",
+        "note": "Mở khóa vĩnh viễn bằng PoolCoin (Money Sink) · 4 tầng giá: 25k / 75k / 200k / 500k PC"
+      }
+    ]
+  },
+  "tags": {
+    "command": "/tags",
+    "total": 13,
+    "items": [
+      {
+        "id": "tan-binh-be-boi",
+        "order": 1,
+        "tag": "[Tân Binh Bể Bơi]",
+        "description": "Tầng 1 — 25.000 PC | Mua tại /shop → Danh Hiệu.",
+        "group": "Shop PoolCoin"
+      },
+      {
+        "id": "kinh-ngu",
+        "order": 2,
+        "tag": "[Kình Ngư]",
+        "description": "Tầng 2 — 75.000 PC | Mua tại /shop → Danh Hiệu.",
+        "group": "Shop PoolCoin"
+      },
+      {
+        "id": "ca-map-tai-chinh",
+        "order": 3,
+        "tag": "[Cá Mập Tài Chính]",
+        "description": "Tầng 3 — 200.000 PC | Thống trị sàn /ah bằng PoolCoin.",
+        "group": "Shop PoolCoin"
+      },
+      {
+        "id": "chu-tich-interpool",
+        "order": 4,
+        "tag": "[Chủ Tịch Interpool]",
+        "description": "Tầng 4 — 500.000 PC | Tiếng nói tối cao tại InterpoolSMP.",
+        "group": "Shop PoolCoin"
+      },
+      {
+        "id": "bac-thay-ngu-phu",
+        "order": 10,
+        "tag": "[Bậc Thầy Ngư Phủ]",
+        "description": "Mốc Skill Fishing Lv 50 | Miễn phí khi đạt tối đa.",
+        "group": "Mốc Skill Lv 50"
+      },
+      {
+        "id": "sat-thu-dai-duong",
+        "order": 11,
+        "tag": "[Sát Thủ Đại Dương]",
+        "description": "Mốc Skill Hunting Lv 50 | Miễn phí khi đạt tối đa.",
+        "group": "Mốc Skill Lv 50"
+      },
+      {
+        "id": "dien-chu-thuy-sinh",
+        "order": 12,
+        "tag": "[Điền Chủ Thủy Sinh]",
+        "description": "Mốc Skill Farming Lv 50 | Miễn phí khi đạt tối đa.",
+        "group": "Mốc Skill Lv 50"
+      },
+      {
+        "id": "tho-mo-vuc-tham",
+        "order": 13,
+        "tag": "[Thợ Mỏ Vực Thẳm]",
+        "description": "Mốc Skill Mining Lv 50 | Miễn phí khi đạt tối đa.",
+        "group": "Mốc Skill Lv 50"
+      },
+      {
+        "id": "than-rung-terralith",
+        "order": 14,
+        "tag": "[Thần Rừng Terralith]",
+        "description": "Mốc Skill Foraging Lv 50 | Miễn phí khi đạt tối đa.",
+        "group": "Mốc Skill Lv 50"
+      },
+      {
+        "id": "thuy-vuong-be-boi",
+        "order": 20,
+        "tag": "[★ Thủy Vương Bể Bơi]",
+        "description": "Gacha 5★ Banner Hợp Nhất (/wish — xoay vòng hằng ngày).",
+        "group": "Độc quyền Gacha 5★"
+      },
+      {
+        "id": "chua-te-vuc-tham",
+        "order": 21,
+        "tag": "[★ Chúa Tể Vực Thẳm]",
+        "description": "Gacha 5★ Banner Hợp Nhất (/wish — xoay vòng hằng ngày).",
+        "group": "Độc quyền Gacha 5★"
+      },
+      {
+        "id": "dac-vu-sao-vang",
+        "order": 22,
+        "tag": "[★ Đặc Vụ Sao Vàng]",
+        "description": "Gacha 5★ Banner Hợp Nhất (/wish — xoay vòng hằng ngày).",
+        "group": "Độc quyền Gacha 5★"
+      },
+      {
+        "id": "huyen-thoai-thuy-trieu",
+        "order": 23,
+        "tag": "[★ Huyền Thoại Thủy Triều]",
+        "description": "Gacha 5★ Banner Hợp Nhất (/wish — xoay vòng hằng ngày).",
+        "group": "Độc quyền Gacha 5★"
+      }
+    ]
+  }
+}

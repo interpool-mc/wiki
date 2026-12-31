@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rương Kho Báu Mỏ &amp; Phù phép — InterpoolSMP Wiki</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261231-5">
+</head>
+<body data-page="mining-enchants">
+  <div class="mobile-topbar">
+    <a class="mobile-brand" href="index.html">
+      <img src="assets/logo.jpg" alt="InterpoolSMP">
+      <span>InterpoolSMP</span>
+    </a>
+    <button id="menu-toggle" class="btn" type="button" aria-expanded="false" aria-controls="deck-sidebar">Mở menu</button>
+  </div>
+
+  <div class="wiki-shell">
+    <aside id="deck-sidebar" class="deck-sidebar">
+      <div>
+        <a class="brand-lockup" href="index.html">
+          <img src="assets/logo.jpg" alt="InterpoolSMP">
+          <span>
+            <span class="brand-name">InterpoolSMP</span>
+            <span class="brand-sub">PaperMC 1.21.11 · PikaMC</span>
+          </span>
+        </a>
+        <nav class="deck-nav" aria-label="Điều hướng chính">
+          <a href="index.html">Trang chủ</a>
+          <a href="skills.html">5 Skill &amp; Câu cá</a>
+          <a href="quests.html">Quest Hợp nhất (36)</a>
+          <a class="active" href="mining-enchants.html">Rương Mỏ &amp; Phù phép</a>
+          <a href="features.html">Tính năng &amp; Lệnh</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-console">
+        <div class="status-row">
+          <span id="status-dot" class="status-dot"></span>
+          <span id="status-text">Đang kiểm tra trạng thái</span>
+        </div>
+        <div class="server-address">
+          <div class="server-address-host" data-server-ip>interpool.pikamc.vn:25340</div>
+          <div class="server-address-meta">PaperMC 1.21.11 · Bedrock port <span data-bedrock-port>25340</span></div>
+        </div>
+        <button class="btn btn-accent btn-block" type="button" data-copy-ip>Sao chép IP</button>
+        <button id="theme-toggle" class="btn btn-block" type="button">Chuyển nền sáng</button>
+      </div>
+    </aside>
+
+    <main class="deck-main">
+      <header class="hero-chamber">
+        <h1>Rương Kho Báu Mỏ 3 bậc &amp; Hệ thống Phù phép</h1>
+        <p class="lead-copy">Khi đào quặng hoặc Deepslate tự nhiên bằng cúp (không dùng <code>Silk Touch</code>), bạn có cơ hội mở trực tiếp <strong>GUI ảo Rương Kho Báu Mỏ</strong> an toàn — không phá hỏng công trình, không bị người khác nhặt đồ. Trang này trình bày đầy đủ cả <strong>3 hệ phù phép đang hoạt động trên server</strong>: <strong>3 phù phép Mỏ PDC</strong> (<code>InterpoolMineChests</code>), <strong>81 phù phép mở rộng</strong> (<code>ExcellentEnchants 5.4+</code>) và <strong>43 phù phép gốc</strong> (<code>Vanilla Minecraft 1.21.11</code>).</p>
+      </header>
+
+      <section class="page-block">
+        <h2 class="section-heading">Tỉ lệ rơi, chống farm &amp; giới hạn ngày</h2>
+        <div id="mine-metrics" class="metric-strip"></div>
+        <div class="info-bar"><strong>Chống farm 3 lớp:</strong> Lưu dấu block người chơi tự đặt qua <code>PersistentDataContainer</code> của Chunk (tự xóa dấu khi phá), chặn hoàn toàn công cụ <code>Silk Touch</code>, và kiểm tra bằng lệnh <code>/minechest stats</code>. Hạn mức làm mới lúc <strong>00:00 (Asia/Ho_Chi_Minh)</strong>.</div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="section-heading">3 Bậc Rương Kho Báu Mỏ</h2>
+        <div id="chest-tiers-grid" class="grid-3"></div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="section-heading">3 Phù phép Mỏ chuyên biệt (<code>InterpoolMineChests</code>)</h2>
+        <div id="mine-enchants-grid" class="grid-3"></div>
+        <div class="info-bar">Sách phù phép Mỏ rơi từ Rương Hiếm/Sử Thi, quay Banner Địa Chấn (<code>/wish</code>) hoặc đổi tại Shop Tinh Huy. Ghép trực tiếp vào cúp trên Đe (Anvil), không xung đột với <code>ExcellentEnchants</code>.</div>
+      </section>
+
+      <section class="page-block">
+        <h2 class="section-heading">Gói Resource Pack Icon Phù Phép (1.21.11)</h2>
+        <div class="card card-accent">
+          <div class="card-top">
+            <h3>Interpool-EnchantIcons-1.21.11.zip</h3>
+            <span class="badge badge-accent">pack_format 75 (1.21.11)</span>
+          </div>
+          <div class="badge-row" style="margin-bottom:10px">
+            <span class="badge">370.5 KB</span>
+            <span class="badge">14 Icon + Chữ số La Mã (I–L)</span>
+            <span class="badge">137 ngôn ngữ (có Tiếng Việt)</span>
+            <span class="badge badge-gold">Bắt buộc tự tải khi vào server</span>
+          </div>
+          <p>Gộp sẵn icon màu cho <strong>43 phù phép Vanilla 1.21.11</strong>, <strong>81 phù phép <code>ExcellentEnchants 5.4+</code></strong> và <strong>3 phù phép Rương Mỏ PDC</strong> (<code>InterpoolMineChests</code>) cùng chữ số La Mã màu xám gọn nhẹ. Khi không tải pack (hoặc người chơi Bedrock), tên phù phép tự fallback an toàn, không lỗi ô vuông <code>□</code>.</p>
+          <div class="hero-actions" style="margin-top:12px">
+            <a class="btn btn-accent" href="downloads/Interpool-EnchantIcons-1.21.11.zip" download>Tải Interpool-EnchantIcons-1.21.11.zip</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="all-enchants" class="page-block">
+        <h2 class="section-heading">
+          <span>Danh mục Toàn bộ Phù phép trên Server</span>
+          <span class="sub-meta"><span id="ench-result-count"></span> · Tra cứu trong game: <code>/eenchants list</code></span>
+        </h2>
+        <div id="enchant-catalog-metrics" class="metric-strip" style="margin-bottom:14px"></div>
+        <div class="ench-search-bar">
+          <input id="ee-search" class="search-input ench-search-input" type="search" placeholder="Tìm kiếm tên phù phép (VD: Veinminer, Dò Kho Báu, Mending, Lunge, cúp, kiếm...)" aria-label="Tìm kiếm tên phù phép">
+        </div>
+        <div id="ench-source-tabs" class="chip-group" style="margin-bottom:10px"></div>
+        <div id="ench-cat-tabs" class="chip-group" style="margin-bottom:16px"></div>
+        <div id="ench-cards-grid" class="grid-3"></div>
+        <div class="info-bar"><strong>Quy tắc ghép Đe (Anvil) &amp; tối ưu TPS:</strong> Giới hạn tối đa <strong>6 phù phép <code>ExcellentEnchants</code>/món</strong>, nhưng vẫn ghép thoải mái thêm cả <strong>3 phù phép Mỏ PDC</strong> trên cùng một cây cúp. Đã tắt nạp nhiên liệu (<code>Charges: false</code>) để ghép sách thân thiện và tắt quét phù phép bị động cho Mob nhằm giữ TPS ổn định trên PikaMC.</div>
+      </section>
+
+      <footer class="deck-footer">
+        <span>Đồng bộ từ <code>InterpoolMineChests/config.yml</code> &amp; <code>ExcellentEnchants/</code>.</span>
+        <span>PaperMC 1.21.11 · GitHub Pages.</span>
+      </footer>
+    </main>
+  </div>
+  <script src="js/app.js?v=20261231-5"></script>
+</body>
+</html>
