@@ -336,9 +336,10 @@ code {
   box-shadow: var(--shadow);
 }
 
-.hero-art {
+.hero-banner {
   width: 100%;
   height: auto;
+  aspect-ratio: 1640 / 924;
   display: block;
   margin-bottom: 18px;
   border-radius: calc(var(--radius) - 2px);
